@@ -1,0 +1,308 @@
+<template>
+  <!-- 根节点不挂 onswipe：那会把手势整个吃掉。需要接住滑动的那张图自己挂。 -->
+  <div class="page">
+    <image class="pagebg" src="/common/backdrop.png"></image>
+    <text class="title">CG 鉴赏</text>
+    <text class="sub">已解锁 {{openCount}}/{{total}} 组 · 点按查看</text>
+
+    <list class="lst" bounces="true" onswipe="ban">
+      <list-item class="item" for="{{rows}}" tid="gid" onclick="open($idx)" onswipe="ban">
+        <div class="card">
+          <image class="thumb" src="{{$item.th}}" if="{{$item.ok}}"></image>
+          <div class="lock" if="{{!$item.ok}}">
+            <text class="lock-t">?</text>
+          </div>
+          <div class="meta">
+            <text class="nm">{{$item.n}}</text>
+            <text class="st">{{$item.st}}</text>
+          </div>
+        </div>
+      </list-item>
+    </list>
+
+    <div class="back" onclick="back" onswipe="ban"><text class="btn-t">返回</text></div>
+
+    <!-- 大图：素材 424×520，比屏幕宽一倍，靠 touchmove 拖动 left 看被裁掉的左右 -->
+    <div class="viewer" if="{{viewing}}">
+      <image class="big" style="{{cgStyle}}" src="{{bigSrc}}"
+             ontouchstart="onCgTouchStart" ontouchmove="onCgTouchMove"
+             ontouchend="onCgTouchEnd" ontouchcancel="onCgTouchEnd"
+             onswipe="onPanSwipe"></image>
+
+      <div class="tapzone zl" if="{{canLeft}}" onclick="panPrev" onswipe="ban"></div>
+      <div class="tapzone zr" if="{{canRight}}" onclick="panNext" onswipe="ban"></div>
+
+      <div class="vtop">
+        <text class="vname">{{vName}}</text>
+      </div>
+      <div class="vclose" onclick="closeView" onswipe="ban"><text class="vclose-t">关闭</text></div>
+
+      <div class="hintplate"></div>
+      <text class="vhint2">按住画面左右拖动，看被裁掉的部分</text>
+      <div class="track"><div class="thumb2" style="{{indStyle}}"></div></div>
+
+      <div class="vbar" if="{{pageAll > 1}}">
+        <div class="vbtn" onclick="prev" onswipe="ban"><text class="vbtn-t">‹</text></div>
+        <text class="vhint">差分 {{pageNo}} / {{pageAll}}</text>
+        <div class="vbtn" onclick="next" onswipe="ban"><text class="vbtn-t">›</text></div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style>
+  .page { width: 212px; height: 520px; background-color: #0b0806; position: relative; overflow: hidden; }
+  .pagebg { position: absolute; top: 0px; left: 0px; width: 212px; height: 520px; object-fit: cover; }
+  .title { position: absolute; top: 22px; left: 0px; width: 212px; text-align: center;
+           font-size: 18px; color: #e6c08a; font-weight: bold; }
+  .sub { position: absolute; top: 48px; left: 0px; width: 212px; text-align: center;
+         font-size: 11px; color: #a99a8c; }
+
+  .lst { position: absolute; top: 66px; left: 0px; width: 212px; height: 376px; }
+  .item { width: 212px; height: 68px; }
+  .card { width: 186px; height: 60px; margin-left: 13px; margin-top: 3px; border-radius: 11px;
+          background-color: rgba(36, 26, 21, 0.66); flex-direction: row; align-items: center;
+          padding-left: 8px; padding-right: 10px; }
+  .thumb { width: 46px; height: 52px; border-radius: 6px; object-fit: cover; }
+  .lock { width: 46px; height: 52px; border-radius: 6px; background-color: rgba(25, 18, 16, 0.75);
+          align-items: center; justify-content: center; }
+  .lock-t { font-size: 22px; color: #5a463a; }
+  /* 38 组里有「良 · 第十二章 · 回忆」这种长名字，留两行，别把后半截切掉 */
+  .meta { flex-direction: column; width: 112px; margin-left: 8px; }
+  .nm { font-size: 12px; color: #f6ecd8; lines: 2; }
+  .st { font-size: 10px; color: #a99a8c; margin-top: 1px; }
+
+  .back { position: absolute; top: 448px; left: 26px; width: 160px; height: 38px;
+          border-radius: 19px; background-color: rgba(42, 29, 23, 0.78);
+          align-items: center; justify-content: center; }
+  .btn-t { font-size: 16px; color: #f6ecd8; }
+
+  .viewer { position: absolute; top: 0px; left: 0px; width: 212px; height: 520px;
+            background-color: #000000; overflow: hidden; }
+  /* width 必须等于 tools/gen_assets.py 的 CG_W；npm test 会核对 */
+  .big { position: absolute; top: 0px; left: 0px; width: 424px; height: 520px;
+         object-fit: fill; }
+
+  /* 左右点击热区：避开顶栏和底部提示 */
+  .tapzone { position: absolute; top: 60px; width: 44px; height: 300px; }
+  .zl { left: 0px; }
+  .zr { left: 168px; }
+
+  .vtop { position: absolute; top: 30px; left: 8px; width: 118px; height: 24px;
+          border-radius: 12px; background-color: rgba(0, 0, 0, 0.55);
+          flex-direction: row; align-items: center; justify-content: center; }
+  .vname { font-size: 11px; color: #f0e4d0; lines: 1; }
+
+  .vclose { position: absolute; top: 30px; left: 132px; width: 48px; height: 24px;
+            border-radius: 12px; background-color: rgba(0, 0, 0, 0.62);
+            align-items: center; justify-content: center; }
+  .vclose-t { font-size: 12px; color: #f0e4d0; }
+
+  .hintplate { position: absolute; top: 372px; left: 14px; width: 184px; height: 30px;
+               border-radius: 10px; background-color: rgba(0, 0, 0, 0.5); }
+  .vhint2 { position: absolute; top: 377px; left: 0px; width: 212px; text-align: center;
+            font-size: 11px; color: rgba(240, 228, 208, 0.92); }
+
+  /* 位置条：轨道 120，滑块宽度 = 120 * 212/424 = 60 */
+  .track { position: absolute; top: 400px; left: 46px; width: 120px; height: 5px;
+           border-radius: 3px; background-color: rgba(255, 255, 255, 0.28); }
+  .thumb2 { position: absolute; top: 0px; left: 0px; width: 60px; height: 5px;
+            border-radius: 3px; background-color: #e6c08a; }
+
+  .vbar { position: absolute; top: 414px; left: 12px; width: 188px; height: 36px;
+          border-radius: 18px; background-color: rgba(0, 0, 0, 0.62);
+          flex-direction: row; align-items: center; justify-content: space-between;
+          padding-left: 5px; padding-right: 5px; }
+  .vbtn { width: 40px; height: 30px; border-radius: 15px; background-color: rgba(42, 29, 23, 0.9);
+          align-items: center; justify-content: center; }
+  .vbtn-t { font-size: 19px; color: #f6ecd8; }
+  .vhint { font-size: 11px; color: rgba(240, 228, 208, 0.9); }
+</style>
+
+<script>
+import router from '@system.router'
+import prompt from '@system.prompt'
+import { CGG } from '../../common/cglist.js'
+import { IMG } from '../../common/assets.js'
+import { loadSeen } from '../../common/reader.js'
+
+// 素材宽度，必须与 tools/gen_assets.py 的 CG_W 一致（npm test 会核对）
+const CG_W = 424
+const CG_PAN_RANGE = CG_W - 212
+const CG_PAN_STEP = Math.round(CG_PAN_RANGE / 2)
+// 手指从屏幕中间起手最多只能挪 106px，而可拖范围 212px
+const CG_DRAG_GAIN = 2.0
+const TRACK_W = 120
+const TRACK_THUMB = Math.round(TRACK_W * 212 / CG_W)
+
+function readX(e) {
+  if (!e) return null
+  let p = null
+  if (e.touches && e.touches.length) p = e.touches[0]
+  else if (e.changedTouches && e.changedTouches.length) p = e.changedTouches[0]
+  else p = e
+  if (!p) return null
+  if (typeof p.clientX === 'number') return p.clientX
+  if (typeof p.pageX === 'number') return p.pageX
+  if (typeof p.x === 'number') return p.x
+  if (typeof p.offsetX === 'number') return p.offsetX
+  return null
+}
+
+function readDir(e) {
+  if (!e) return ''
+  if (typeof e.direction === 'string') return e.direction
+  if (e.detail && typeof e.detail.direction === 'string') return e.detail.direction
+  if (e.target && typeof e.target.direction === 'string') return e.target.direction
+  return ''
+}
+
+export default {
+  // 统一用 protected，不要用 data（两者不能共存，运行时会抛错）
+  protected: {
+    rows: [],
+    openCount: 0,
+    total: 0,
+    viewing: false,
+    bigSrc: '',
+    cgStyle: 'left: 0px;',
+    indStyle: 'left: 0px;',
+    canLeft: false,
+    canRight: true,
+    vName: '',
+    pageNo: 1,
+    pageAll: 1
+  },
+
+  onInit() {
+    this.seen = {}
+    this.groups = CGG || []
+    this.curGroup = -1
+    this.curPage = 0
+    this.cgLeft = 0
+    this.touchX = null
+    this.touchLeft = 0
+    this.lockTap = 0
+    loadSeen((list) => {
+      for (let i = 0; i < list.length; i++) this.seen[list[i]] = 1
+      this.build()
+    })
+  },
+
+  build() {
+    const rows = []
+    let open = 0
+    for (let i = 0; i < this.groups.length; i++) {
+      const g = this.groups[i]
+      let ok = false
+      for (let j = 0; j < g.im.length; j++) {
+        if (this.seen[g.im[j]]) { ok = true; break }
+      }
+      if (ok) open++
+      rows.push({
+        th: g.th || IMG[g.im[0]] || '',
+        n: g.n,
+        ok: ok,
+        st: ok ? (g.im.length + ' 张') : '未解锁'
+      })
+    }
+    this.rows = rows
+    this.openCount = open
+    this.total = this.groups.length
+  },
+
+  ban() {},
+  lock() { this.lockTap = Date.now() },
+
+  open(i) {
+    this.lock()
+    const g = this.groups[i]
+    if (!g) return
+    let ok = false
+    for (let j = 0; j < g.im.length; j++) if (this.seen[g.im[j]]) { ok = true; break }
+    if (!ok) {
+      prompt.showToast({ message: '还没在剧情里看到这一组' })
+      return
+    }
+    this.curGroup = i
+    this.curPage = 0
+    this.vName = g.n
+    this.pageAll = g.im.length
+    this.showPage()
+    this.viewing = true
+  },
+
+  showPage() {
+    const g = this.groups[this.curGroup]
+    if (!g) return
+    this.bigSrc = IMG[g.im[this.curPage]] || ''
+    this.pageNo = this.curPage + 1
+    // 每张都从中间开始看：生成时已把主体对准窗口中心
+    this.setPan(-CG_PAN_RANGE / 2)
+  },
+
+  setPan(v) {
+    let l = v
+    if (l > 0) l = 0
+    if (l < -CG_PAN_RANGE) l = -CG_PAN_RANGE
+    l = Math.round(l)
+    this.cgLeft = l
+    this.cgStyle = 'left: ' + l + 'px;'
+    this.canLeft = l < -2
+    this.canRight = l > -CG_PAN_RANGE + 2
+    const ratio = CG_PAN_RANGE > 0 ? (-l / CG_PAN_RANGE) : 0
+    this.indStyle = 'left: ' + Math.round((TRACK_W - TRACK_THUMB) * ratio) + 'px;'
+  },
+
+  onCgTouchStart(e) {
+    const x = readX(e)
+    if (x === null) return
+    this.touchX = x
+    this.touchLeft = this.cgLeft
+  },
+
+  onCgTouchMove(e) {
+    if (this.touchX === null) return
+    const x = readX(e)
+    if (x === null) return
+    // 屏幕窄，手指行程只有 106px，乘 2 才能一次拖完
+    this.setPan(this.touchLeft + (x - this.touchX) * CG_DRAG_GAIN)
+  },
+
+  onCgTouchEnd() { this.touchX = null },
+
+  onPanSwipe(e) {
+    const dir = readDir(e)
+    if (dir === 'left') this.setPan(this.cgLeft - CG_PAN_STEP)
+    else if (dir === 'right') this.setPan(this.cgLeft + CG_PAN_STEP)
+  },
+
+  panPrev() { this.lock(); this.setPan(this.cgLeft + CG_PAN_STEP) },
+  panNext() { this.lock(); this.setPan(this.cgLeft - CG_PAN_STEP) },
+
+  prev() {
+    this.lock()
+    const g = this.groups[this.curGroup]
+    if (!g) return
+    this.curPage = (this.curPage - 1 + g.im.length) % g.im.length
+    this.showPage()
+  },
+
+  next() {
+    this.lock()
+    const g = this.groups[this.curGroup]
+    if (!g) return
+    this.curPage = (this.curPage + 1) % g.im.length
+    this.showPage()
+  },
+
+  closeView() {
+    this.lock()
+    this.viewing = false
+    this.bigSrc = ''
+    this.vName = ''
+  },
+
+  back() { router.back() }
+}
+</script>

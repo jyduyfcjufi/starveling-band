@@ -1,0 +1,179 @@
+<template>
+  <div class="page" onswipe="ban">
+    <image class="pagebg" src="/common/backdrop.png"></image>
+    <text class="title">{{mode === 'save' ? '保存进度' : '读取进度'}}</text>
+    <text class="sub">{{mode === 'save' ? '点按覆盖 · 长按删除' : '点按读取 · 长按删除'}}</text>
+
+    <list class="lst" bounces="true" onswipe="ban">
+      <list-item class="item" for="{{rows}}" tid="rid" onclick="pick($idx)" onlongpress="askDelete($idx)" onswipe="ban">
+        <div class="card">
+          <div class="card-l">
+            <text class="card-name">{{$item.name}}</text>
+            <text class="card-info">{{$item.info}}</text>
+          </div>
+          <text class="card-tag">{{$item.tag}}</text>
+        </div>
+      </list-item>
+    </list>
+
+    <div class="back" onclick="back" onswipe="ban"><text class="btn-t">返回</text></div>
+
+    <div class="scrim" if="{{confirmIdx >= 0}}">
+      <div class="dialog">
+        <text class="dg-title">删除存档？</text>
+        <text class="dg-sub">此操作无法撤销</text>
+        <div class="dg-row">
+          <div class="dg-btn" onclick="cancelDelete" onswipe="ban"><text class="dg-t">取消</text></div>
+          <div class="dg-btn dg-danger" onclick="doDelete" onswipe="ban"><text class="dg-t">删除</text></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style>
+  .page { width: 212px; height: 520px; background-color: #0b0806; position: relative; overflow: hidden; }
+  .pagebg { position: absolute; top: 0px; left: 0px; width: 212px; height: 520px; object-fit: cover; }
+  .title { position: absolute; top: 22px; left: 0px; width: 212px; text-align: center;
+           font-size: 18px; color: #e6c08a; font-weight: bold; }
+  .sub { position: absolute; top: 48px; left: 0px; width: 212px; text-align: center;
+         font-size: 11px; color: #a99a8c; }
+
+  /* 自动存档 + 6 个手动槽 = 7 行，一屏放得下 */
+  .lst { position: absolute; top: 66px; left: 0px; width: 212px; height: 376px; }
+
+  .item { width: 212px; height: 56px; }
+  .card { width: 186px; height: 50px; margin-left: 13px; margin-top: 3px; border-radius: 11px;
+          background-color: rgba(36, 26, 21, 0.66); flex-direction: row; align-items: center;
+          padding-left: 11px; padding-right: 9px; }
+  .card-l { flex-direction: column; width: 142px; }
+  .card-name { font-size: 15px; color: #f6ecd8; lines: 1; }
+  .card-info { font-size: 11px; color: #a99a8c; margin-top: 2px; lines: 1; }
+  .card-tag { font-size: 11px; color: #c0926a; width: 26px; text-align: right; }
+
+  .back { position: absolute; top: 448px; left: 26px; width: 160px; height: 38px;
+          border-radius: 19px; background-color: rgba(42, 29, 23, 0.78);
+          align-items: center; justify-content: center; }
+  .btn-t { font-size: 16px; color: #f6ecd8; }
+
+  .scrim { position: absolute; top: 0px; left: 0px; width: 212px; height: 520px;
+           background-color: rgba(0, 0, 0, 0.74); align-items: center; justify-content: center; }
+  .dialog { width: 190px; height: 158px; border-radius: 14px; background-color: rgba(36, 26, 21, 0.92);
+            flex-direction: column; align-items: center; padding-top: 18px; }
+  .dg-title { font-size: 17px; color: #f6ecd8; font-weight: bold; }
+  .dg-sub { font-size: 11px; color: #a99a8c; margin-top: 6px; margin-bottom: 16px; }
+  .dg-row { width: 154px; flex-direction: row; justify-content: space-between; }
+  .dg-btn { width: 72px; height: 34px; border-radius: 17px; background-color: rgba(42, 29, 23, 0.85);
+            align-items: center; justify-content: center; }
+  .dg-danger { background-color: rgba(143, 47, 39, 0.92); }
+  .dg-t { font-size: 14px; color: #f6ecd8; }
+</style>
+
+<script>
+import router from '@system.router'
+import prompt from '@system.prompt'
+import storage from '@system.storage'
+import { MAX_SLOTS, loadSaves, saveSaves, loadAutoSave } from '../../common/reader.js'
+
+const SAVE_MAGIC = 'starveling-band-1'
+
+export default {
+  // ⚠️ data 不能与 protected 同时存在（运行时会抛错并导致页面 VM 创建失败）
+  protected: {
+    mode: 'load',
+    rows: [],
+    confirmIdx: -1
+  },
+
+  onInit() {
+    this.slots = []
+    this.auto = null
+    this.pending = null
+    this.suppress = false
+    loadSaves((list) => { this.slots = Array.isArray(list) ? list : [] })
+    loadAutoSave((d) => { this.auto = d })
+    storage.get({
+      key: 'pendingSave',
+      default: '',
+      success: (v) => {
+        if (v) {
+          try { this.pending = JSON.parse(v) } catch (e) { this.pending = null }
+        }
+        storage.delete({ key: 'pendingSave' })
+        this.render()
+      },
+      fail: () => this.render()
+    })
+  },
+
+  render() {
+    const rows = []
+    let ai = '（空）'
+    if (this.auto && this.auto.magic === SAVE_MAGIC) ai = this.describe(this.auto)
+    rows.push({ name: '自动存档', info: ai, tag: this.mode === 'save' ? '自动' : '读取' })
+
+    for (let i = 0; i < MAX_SLOTS; i++) {
+      const s = this.slots[i]
+      rows.push({
+        name: '存档 ' + (i + 1),
+        info: s && s.magic === SAVE_MAGIC ? this.describe(s) : '（空）',
+        tag: this.mode === 'save' ? '覆盖' : (s ? '读取' : '空')
+      })
+    }
+    this.rows = rows
+  },
+
+  describe(s) {
+    const t = s.text || ''
+    return (s.chapterTitle || ('第' + ((s.chapter || 0) + 1) + '章')) + ' · ' +
+      (t.length > 8 ? t.slice(0, 8) + '…' : t)
+  },
+
+  ban() {},
+
+  pick(idx) {
+    if (this.suppress) { this.suppress = false; return }
+    if (idx === 0) {
+      if (this.mode !== 'load') { prompt.showToast({ message: '自动存档不可覆盖' }); return }
+      if (!this.auto || this.auto.magic !== SAVE_MAGIC) { prompt.showToast({ message: '暂无自动存档' }); return }
+      router.replace({ uri: 'pages/game', params: { auto: '1' } })
+      return
+    }
+    const slot = idx - 1
+    if (this.mode === 'save') {
+      if (!this.pending) { prompt.showToast({ message: '没有可保存的进度' }); return }
+      const list = this.slots.slice()
+      list[slot] = this.pending
+      this.slots = list
+      saveSaves(list, (ok) => {
+        prompt.showToast({ message: ok ? '已保存到存档 ' + (slot + 1) : '保存失败' })
+        this.render()
+      })
+      return
+    }
+    const s = this.slots[slot]
+    if (!s || s.magic !== SAVE_MAGIC) { prompt.showToast({ message: '该存档为空' }); return }
+    router.replace({ uri: 'pages/game', params: { load: String(slot) } })
+  },
+
+  askDelete(idx) {
+    if (idx === 0) { prompt.showToast({ message: '自动存档不可删除' }); return }
+    this.suppress = true
+    this.confirmIdx = idx
+  },
+
+  cancelDelete() { this.confirmIdx = -1 },
+
+  doDelete() {
+    const idx = this.confirmIdx
+    this.confirmIdx = -1
+    if (idx <= 0) return
+    const list = this.slots.slice()
+    list[idx - 1] = null
+    this.slots = list
+    saveSaves(list, () => this.render())
+  },
+
+  back() { router.back() }
+}
+</script>

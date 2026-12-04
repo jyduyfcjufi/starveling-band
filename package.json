@@ -1,0 +1,26 @@
+{
+  "name": "starveling-band",
+  "private": true,
+  "version": "1.0.0",
+  "description": "饿殍：明末千里行 —— 小米手环 11（Vela 快应用）移植",
+  "scripts": {
+    "build": "node tools/build.js",
+    "release": "node tools/build.js release",
+    "start": "aiot start",
+    "test": "node tools/test_paginate.js",
+    "validate": "python3 tools/validate_story.py .",
+    "simulate": "python3 tools/simulate.py .",
+    "check": "npm run validate && npm run simulate && npm test",
+    "story": "python3 tools/gen_story.py ../extracted .",
+    "assets": "python3 tools/gen_assets.py .",
+    "preview": "python3 tools/preview_ui.py",
+    "verify": "python3 tools/check_encoding.py ."
+  },
+  "devDependencies": {
+    "aiot-toolkit": "2.0.5",
+    "@aiot-toolkit/jsc": "^1.0.9"
+  },
+  "browserslist": [
+    "chrome 65"
+  ]
+}

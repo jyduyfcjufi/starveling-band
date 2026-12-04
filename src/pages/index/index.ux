@@ -1,0 +1,87 @@
+<template>
+  <div class="page" onswipe="ban">
+    <image class="bg" src="/common/home.png"></image>
+    <div class="shade"></div>
+
+    <div class="panel">
+      <text class="resume" if="{{hasAuto}}">最近进度 · {{autoText}}</text>
+      <text class="resume" if="{{!hasAuto}}">尚无存档 · 从序章开始</text>
+
+      <div class="btn btn-main" onclick="start" onswipe="ban"><text class="btn-t">开始阅读</text></div>
+      <div class="btn" if="{{hasAuto}}" onclick="resume" onswipe="ban"><text class="btn-t">继续阅读</text></div>
+
+      <div class="row">
+        <div class="btn btn-3" onclick="openSaves" onswipe="ban"><text class="btn-ts">存档</text></div>
+        <div class="btn btn-3" onclick="openChapters" onswipe="ban"><text class="btn-ts">章节</text></div>
+        <div class="btn btn-3" onclick="openCg" onswipe="ban"><text class="btn-ts">CG</text></div>
+      </div>
+      <div class="row">
+        <div class="btn btn-2" onclick="openSettings" onswipe="ban"><text class="btn-ts">设置</text></div>
+        <div class="btn btn-2" onclick="openAbout" onswipe="ban"><text class="btn-ts">关于</text></div>
+      </div>
+      <div class="btn btn-quit" onclick="quit" onswipe="ban"><text class="btn-t">退出</text></div>
+    </div>
+  </div>
+</template>
+
+<style>
+  .page { width: 212px; height: 520px; background-color: #080605; position: relative; overflow: hidden; }
+  .bg { position: absolute; top: 0px; left: 0px; width: 212px; height: 520px; object-fit: cover; }
+  /* 压暗层：用 rgba 背景色而不是 opacity（opacity 会让整棵子树离屏合成） */
+  .shade { position: absolute; top: 0px; left: 0px; width: 212px; height: 520px;
+           background-color: rgba(8, 6, 5, 0.24); }
+
+  /* 半透明面板：下面的标题画会透出来 */
+  .panel { position: absolute; top: 280px; left: 0px; width: 212px; height: 240px;
+           background-color: rgba(16, 11, 9, 0.70); flex-direction: column;
+           align-items: center; padding-top: 8px; }
+  .resume { font-size: 12px; color: #c7b7a4; margin-bottom: 6px; }
+
+  .btn { width: 168px; height: 38px; border-radius: 19px; background-color: rgba(42, 29, 23, 0.80);
+         align-items: center; justify-content: center; margin-bottom: 5px; }
+  .btn-main { background-color: rgba(143, 47, 39, 0.88); }
+  .btn-quit { background-color: rgba(29, 21, 18, 0.68); height: 34px; margin-top: 4px; }
+  .btn-t { font-size: 15px; color: #f6ecd8; }
+  .btn-ts { font-size: 12px; color: #f0e4d0; }
+  .row { width: 168px; flex-direction: row; justify-content: space-between; }
+  .btn-3 { width: 52px; height: 32px; border-radius: 16px; margin-bottom: 5px; }
+  .btn-2 { width: 82px; height: 32px; border-radius: 16px; margin-bottom: 5px; }
+</style>
+
+<script>
+import router from '@system.router'
+import { loadAutoSave } from '../../common/reader.js'
+
+export default {
+  // 统一用 protected，不要用 data（两者不能共存，会抛错）
+  protected: {
+    hasAuto: false,
+    autoText: ''
+  },
+
+  onInit() { this.refresh() },
+  onShow() { this.refresh() },
+
+  refresh() {
+    loadAutoSave((d) => {
+      if (!d || d.magic !== 'starveling-band-1' || !d.pc) {
+        this.hasAuto = false
+        this.autoText = ''
+        return
+      }
+      this.autoText = d.chapterTitle || ('第' + ((d.chapter || 0) + 1) + ' 章')
+      this.hasAuto = true
+    })
+  },
+
+  ban() {},
+  start() { router.push({ uri: 'pages/game' }) },
+  resume() { router.push({ uri: 'pages/game', params: { auto: '1' } }) },
+  openSaves() { router.push({ uri: 'pages/saves', params: { mode: 'load' } }) },
+  openChapters() { router.push({ uri: 'pages/chapters' }) },
+  openCg() { router.push({ uri: 'pages/cg' }) },
+  openSettings() { router.push({ uri: 'pages/settings' }) },
+  openAbout() { router.push({ uri: 'pages/about' }) },
+  quit() { this.$app.exit() }
+}
+</script>

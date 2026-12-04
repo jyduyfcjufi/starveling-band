@@ -1,0 +1,2474 @@
+[
+ {
+  "i": 0,
+  "kind": "bg",
+  "src": "bg/山林.png",
+  "out": "/common/img/b/000.png"
+ },
+ {
+  "i": 1,
+  "kind": "sp",
+  "src": "character/舌头/和善.png",
+  "out": "/common/img/s/001.png"
+ },
+ {
+  "i": 2,
+  "kind": "sp",
+  "src": "character/舌头/思考.png",
+  "out": "/common/img/s/002.png"
+ },
+ {
+  "i": 3,
+  "kind": "sp",
+  "src": "character/舌头/严肃.png",
+  "out": "/common/img/s/003.png"
+ },
+ {
+  "i": 4,
+  "kind": "sp",
+  "src": "character/舌头/通常.png",
+  "out": "/common/img/s/004.png"
+ },
+ {
+  "i": 5,
+  "kind": "sp",
+  "src": "character/舌头/无奈.png",
+  "out": "/common/img/s/005.png"
+ },
+ {
+  "i": 6,
+  "kind": "sp",
+  "src": "character/舌头/愠怒.png",
+  "out": "/common/img/s/006.png"
+ },
+ {
+  "i": 7,
+  "kind": "bg",
+  "src": "bg/华州城街道昼.png",
+  "out": "/common/img/b/007.png"
+ },
+ {
+  "i": 8,
+  "kind": "bg",
+  "src": "bg/客栈1.png",
+  "out": "/common/img/b/008.png"
+ },
+ {
+  "i": 9,
+  "kind": "sp",
+  "src": "character/尹三/通常.png",
+  "out": "/common/img/s/009.png"
+ },
+ {
+  "i": 10,
+  "kind": "sp",
+  "src": "character/尹三/愠怒.png",
+  "out": "/common/img/s/010.png"
+ },
+ {
+  "i": 11,
+  "kind": "sp",
+  "src": "character/尹三/叹气.png",
+  "out": "/common/img/s/011.png"
+ },
+ {
+  "i": 12,
+  "kind": "sp",
+  "src": "character/翠儿/被绑窘迫.png",
+  "out": "/common/img/s/012.png"
+ },
+ {
+  "i": 13,
+  "kind": "sp",
+  "src": "character/红儿/被绑闭嘴.png",
+  "out": "/common/img/s/013.png"
+ },
+ {
+  "i": 14,
+  "kind": "sp",
+  "src": "character/琼华/被绑闭嘴.png",
+  "out": "/common/img/s/014.png"
+ },
+ {
+  "i": 15,
+  "kind": "sp",
+  "src": "character/呆傻小孩/小男孩1.png",
+  "out": "/common/img/s/015.png"
+ },
+ {
+  "i": 16,
+  "kind": "sp",
+  "src": "character/呆傻小孩/小男孩2.png",
+  "out": "/common/img/s/016.png"
+ },
+ {
+  "i": 17,
+  "kind": "sp",
+  "src": "character/满穗/通常a.png",
+  "out": "/common/img/s/017.png"
+ },
+ {
+  "i": 18,
+  "kind": "sp",
+  "src": "character/翠儿/被绑闭嘴.png",
+  "out": "/common/img/s/018.png"
+ },
+ {
+  "i": 19,
+  "kind": "sp",
+  "src": "character/满穗/思考.png",
+  "out": "/common/img/s/019.png"
+ },
+ {
+  "i": 20,
+  "kind": "sp",
+  "src": "character/满穗/通常.png",
+  "out": "/common/img/s/020.png"
+ },
+ {
+  "i": 21,
+  "kind": "sp",
+  "src": "character/舌头/警告.png",
+  "out": "/common/img/s/021.png"
+ },
+ {
+  "i": 22,
+  "kind": "sp",
+  "src": "character/琼华/被绑害怕.png",
+  "out": "/common/img/s/022.png"
+ },
+ {
+  "i": 23,
+  "kind": "sp",
+  "src": "character/满穗/被绑思考.png",
+  "out": "/common/img/s/023.png"
+ },
+ {
+  "i": 24,
+  "kind": "sp",
+  "src": "character/翠儿/被绑张嘴.png",
+  "out": "/common/img/s/024.png"
+ },
+ {
+  "i": 25,
+  "kind": "sp",
+  "src": "character/红儿/被绑张嘴.png",
+  "out": "/common/img/s/025.png"
+ },
+ {
+  "i": 26,
+  "kind": "sp",
+  "src": "character/琼华/被绑窘迫.png",
+  "out": "/common/img/s/026.png"
+ },
+ {
+  "i": 27,
+  "kind": "sp",
+  "src": "character/满穗/被绑通常.png",
+  "out": "/common/img/s/027.png"
+ },
+ {
+  "i": 28,
+  "kind": "sp",
+  "src": "character/红儿/被绑窘迫.png",
+  "out": "/common/img/s/028.png"
+ },
+ {
+  "i": 29,
+  "kind": "sp",
+  "src": "character/琼华/被绑张嘴.png",
+  "out": "/common/img/s/029.png"
+ },
+ {
+  "i": 30,
+  "kind": "bg",
+  "src": "bg/天空夜.png",
+  "out": "/common/img/b/030.png"
+ },
+ {
+  "i": 31,
+  "kind": "bg",
+  "src": "bg/山林夜.png",
+  "out": "/common/img/b/031.png"
+ },
+ {
+  "i": 32,
+  "kind": "bg",
+  "src": "bg/篝火营地.png",
+  "out": "/common/img/b/032.png"
+ },
+ {
+  "i": 33,
+  "kind": "sp",
+  "src": "character/满穗/被绑通常a.png",
+  "out": "/common/img/s/033.png"
+ },
+ {
+  "i": 34,
+  "kind": "sp",
+  "src": "character/满穗/被绑微笑a.png",
+  "out": "/common/img/s/034.png"
+ },
+ {
+  "i": 35,
+  "kind": "bg",
+  "src": "bg/山内湖夜.png",
+  "out": "/common/img/b/035.png"
+ },
+ {
+  "i": 36,
+  "kind": "sp",
+  "src": "character/满穗/脸红.png",
+  "out": "/common/img/s/036.png"
+ },
+ {
+  "i": 37,
+  "kind": "cg",
+  "src": "event/liang/cg2-1.png",
+  "out": "/common/img/c/037.png"
+ },
+ {
+  "i": 38,
+  "kind": "cg",
+  "src": "event/liang/cg2-2.png",
+  "out": "/common/img/c/038.png"
+ },
+ {
+  "i": 39,
+  "kind": "sp",
+  "src": "character/满穗/求饶含泪.png",
+  "out": "/common/img/s/039.png"
+ },
+ {
+  "i": 40,
+  "kind": "sp",
+  "src": "character/满穗/脸红含泪.png",
+  "out": "/common/img/s/040.png"
+ },
+ {
+  "i": 41,
+  "kind": "sp",
+  "src": "character/满穗/恐慌闭嘴.png",
+  "out": "/common/img/s/041.png"
+ },
+ {
+  "i": 42,
+  "kind": "sp",
+  "src": "character/满穗/恐慌张嘴.png",
+  "out": "/common/img/s/042.png"
+ },
+ {
+  "i": 43,
+  "kind": "sp",
+  "src": "character/满穗/窘迫.png",
+  "out": "/common/img/s/043.png"
+ },
+ {
+  "i": 44,
+  "kind": "sp",
+  "src": "character/满穗/伤心.png",
+  "out": "/common/img/s/044.png"
+ },
+ {
+  "i": 45,
+  "kind": "sp",
+  "src": "character/满穗/警告.png",
+  "out": "/common/img/s/045.png"
+ },
+ {
+  "i": 46,
+  "kind": "sp",
+  "src": "character/满穗/恐慌说话含泪.png",
+  "out": "/common/img/s/046.png"
+ },
+ {
+  "i": 47,
+  "kind": "sp",
+  "src": "character/满穗/愠怒.png",
+  "out": "/common/img/s/047.png"
+ },
+ {
+  "i": 48,
+  "kind": "sp",
+  "src": "character/满穗/心虚.png",
+  "out": "/common/img/s/048.png"
+ },
+ {
+  "i": 49,
+  "kind": "sp",
+  "src": "character/满穗/阴脸.png",
+  "out": "/common/img/s/049.png"
+ },
+ {
+  "i": 50,
+  "kind": "sp",
+  "src": "character/满穗/哭泣.png",
+  "out": "/common/img/s/050.png"
+ },
+ {
+  "i": 51,
+  "kind": "sp",
+  "src": "character/满穗/含泪.png",
+  "out": "/common/img/s/051.png"
+ },
+ {
+  "i": 52,
+  "kind": "sp",
+  "src": "character/满穗/委屈.png",
+  "out": "/common/img/s/052.png"
+ },
+ {
+  "i": 53,
+  "kind": "cg",
+  "src": "event/sui/cp0/1.png",
+  "out": "/common/img/c/053.png"
+ },
+ {
+  "i": 54,
+  "kind": "cg",
+  "src": "event/sui/cp0/2.png",
+  "out": "/common/img/c/054.png"
+ },
+ {
+  "i": 55,
+  "kind": "cg",
+  "src": "event/sui/cp0/3.png",
+  "out": "/common/img/c/055.png"
+ },
+ {
+  "i": 56,
+  "kind": "cg",
+  "src": "event/sui/cp0/4.png",
+  "out": "/common/img/c/056.png"
+ },
+ {
+  "i": 57,
+  "kind": "cg",
+  "src": "event/sui/cp0/5.png",
+  "out": "/common/img/c/057.png"
+ },
+ {
+  "i": 58,
+  "kind": "cg",
+  "src": "event/sui/cp0/6.png",
+  "out": "/common/img/c/058.png"
+ },
+ {
+  "i": 59,
+  "kind": "cg",
+  "src": "event/sui/cp0/7.png",
+  "out": "/common/img/c/059.png"
+ },
+ {
+  "i": 60,
+  "kind": "cg",
+  "src": "event/sui/cp0/8.png",
+  "out": "/common/img/c/060.png"
+ },
+ {
+  "i": 61,
+  "kind": "cg",
+  "src": "event/sui/cp0/9.png",
+  "out": "/common/img/c/061.png"
+ },
+ {
+  "i": 62,
+  "kind": "cg",
+  "src": "event/sui/cp0/10.png",
+  "out": "/common/img/c/062.png"
+ },
+ {
+  "i": 63,
+  "kind": "cg",
+  "src": "event/sui/cp0/11.png",
+  "out": "/common/img/c/063.png"
+ },
+ {
+  "i": 64,
+  "kind": "cg",
+  "src": "event/sui/cp0/12.png",
+  "out": "/common/img/c/064.png"
+ },
+ {
+  "i": 65,
+  "kind": "cg",
+  "src": "event/sui/cp0/13.png",
+  "out": "/common/img/c/065.png"
+ },
+ {
+  "i": 66,
+  "kind": "cg",
+  "src": "event/sui/cp0/14.png",
+  "out": "/common/img/c/066.png"
+ },
+ {
+  "i": 67,
+  "kind": "cg",
+  "src": "event/liang/cg4-3.png",
+  "out": "/common/img/c/067.png"
+ },
+ {
+  "i": 68,
+  "kind": "sp",
+  "src": "character/满穗/被绑微笑.png",
+  "out": "/common/img/s/068.png"
+ },
+ {
+  "i": 69,
+  "kind": "sp",
+  "src": "character/满穗/被绑窘迫.png",
+  "out": "/common/img/s/069.png"
+ },
+ {
+  "i": 70,
+  "kind": "bg",
+  "src": "bg/山崖夜.png",
+  "out": "/common/img/b/070.png"
+ },
+ {
+  "i": 71,
+  "kind": "bg",
+  "src": "bg/山崖篝火夜.png",
+  "out": "/common/img/b/071.png"
+ },
+ {
+  "i": 72,
+  "kind": "sp",
+  "src": "character/满穗/微笑.png",
+  "out": "/common/img/s/072.png"
+ },
+ {
+  "i": 73,
+  "kind": "sp",
+  "src": "character/满穗/无奈.png",
+  "out": "/common/img/s/073.png"
+ },
+ {
+  "i": 74,
+  "kind": "cg",
+  "src": "event/liang/cg4-1a.png",
+  "out": "/common/img/c/074.png"
+ },
+ {
+  "i": 75,
+  "kind": "cg",
+  "src": "event/liang/cg4-1c.png",
+  "out": "/common/img/c/075.png"
+ },
+ {
+  "i": 76,
+  "kind": "cg",
+  "src": "event/liang/cg4-2b.png",
+  "out": "/common/img/c/076.png"
+ },
+ {
+  "i": 77,
+  "kind": "cg",
+  "src": "event/liang/1.png",
+  "out": "/common/img/c/077.png"
+ },
+ {
+  "i": 78,
+  "kind": "cg",
+  "src": "event/liang/2.png",
+  "out": "/common/img/c/078.png"
+ },
+ {
+  "i": 79,
+  "kind": "cg",
+  "src": "event/liang/3.png",
+  "out": "/common/img/c/079.png"
+ },
+ {
+  "i": 80,
+  "kind": "bg",
+  "src": "bg/山林崎岖夜.png",
+  "out": "/common/img/b/080.png"
+ },
+ {
+  "i": 81,
+  "kind": "bg",
+  "src": "bg/天空.png",
+  "out": "/common/img/b/081.png"
+ },
+ {
+  "i": 82,
+  "kind": "bg",
+  "src": "bg/山林崎岖.png",
+  "out": "/common/img/b/082.png"
+ },
+ {
+  "i": 83,
+  "kind": "sp",
+  "src": "character/翠儿/被绑流泪害怕.png",
+  "out": "/common/img/s/083.png"
+ },
+ {
+  "i": 84,
+  "kind": "sp",
+  "src": "character/npc/官兵甲.png",
+  "out": "/common/img/s/084.png"
+ },
+ {
+  "i": 85,
+  "kind": "sp",
+  "src": "character/舌头/心虚.png",
+  "out": "/common/img/s/085.png"
+ },
+ {
+  "i": 86,
+  "kind": "sp",
+  "src": "character/琼华/通常.png",
+  "out": "/common/img/s/086.png"
+ },
+ {
+  "i": 87,
+  "kind": "sp",
+  "src": "character/琼华/害怕.png",
+  "out": "/common/img/s/087.png"
+ },
+ {
+  "i": 88,
+  "kind": "sp",
+  "src": "character/琼华/失落.png",
+  "out": "/common/img/s/088.png"
+ },
+ {
+  "i": 89,
+  "kind": "sp",
+  "src": "character/npc/官兵乙.png",
+  "out": "/common/img/s/089.png"
+ },
+ {
+  "i": 90,
+  "kind": "sp",
+  "src": "character/npc/官兵甲假笑.png",
+  "out": "/common/img/s/090.png"
+ },
+ {
+  "i": 91,
+  "kind": "sp",
+  "src": "character/舌头/暴怒.png",
+  "out": "/common/img/s/091.png"
+ },
+ {
+  "i": 92,
+  "kind": "sp",
+  "src": "character/红儿/被绑害怕流泪.png",
+  "out": "/common/img/s/092.png"
+ },
+ {
+  "i": 93,
+  "kind": "sp",
+  "src": "character/满穗/微笑a.png",
+  "out": "/common/img/s/093.png"
+ },
+ {
+  "i": 94,
+  "kind": "sp",
+  "src": "character/满穗/思考a.png",
+  "out": "/common/img/s/094.png"
+ },
+ {
+  "i": 95,
+  "kind": "sp",
+  "src": "character/满穗/开心a.png",
+  "out": "/common/img/s/095.png"
+ },
+ {
+  "i": 96,
+  "kind": "sp",
+  "src": "character/满穗/开心说话a.png",
+  "out": "/common/img/s/096.png"
+ },
+ {
+  "i": 97,
+  "kind": "bg",
+  "src": "bg/山林崎岖雾.png",
+  "out": "/common/img/b/097.png"
+ },
+ {
+  "i": 98,
+  "kind": "bg",
+  "src": "bg/水沟村.png",
+  "out": "/common/img/b/098.png"
+ },
+ {
+  "i": 99,
+  "kind": "bg",
+  "src": "bg/水沟屠宰场.png",
+  "out": "/common/img/b/099.png"
+ },
+ {
+  "i": 100,
+  "kind": "sp",
+  "src": "character/npc/村民甲.png",
+  "out": "/common/img/s/100.png"
+ },
+ {
+  "i": 101,
+  "kind": "sp",
+  "src": "character/npc/村民乙.png",
+  "out": "/common/img/s/101.png"
+ },
+ {
+  "i": 102,
+  "kind": "sp",
+  "src": "character/npc/村民丙.png",
+  "out": "/common/img/s/102.png"
+ },
+ {
+  "i": 103,
+  "kind": "sp",
+  "src": "character/npc/村民丙哭泣.png",
+  "out": "/common/img/s/103.png"
+ },
+ {
+  "i": 104,
+  "kind": "sp",
+  "src": "character/满穗/开心说话.png",
+  "out": "/common/img/s/104.png"
+ },
+ {
+  "i": 105,
+  "kind": "sp",
+  "src": "character/满穗/开心.png",
+  "out": "/common/img/s/105.png"
+ },
+ {
+  "i": 106,
+  "kind": "sp",
+  "src": "character/满穗/说话.png",
+  "out": "/common/img/s/106.png"
+ },
+ {
+  "i": 107,
+  "kind": "sp",
+  "src": "character/满穗/疑问.png",
+  "out": "/common/img/s/107.png"
+ },
+ {
+  "i": 108,
+  "kind": "sp",
+  "src": "character/满穗/警告a.png",
+  "out": "/common/img/s/108.png"
+ },
+ {
+  "i": 109,
+  "kind": "sp",
+  "src": "character/满穗/愠怒a.png",
+  "out": "/common/img/s/109.png"
+ },
+ {
+  "i": 110,
+  "kind": "cg",
+  "src": "event/sui/cp1/1.png",
+  "out": "/common/img/c/110.png"
+ },
+ {
+  "i": 111,
+  "kind": "cg",
+  "src": "event/sui/cp1/2.png",
+  "out": "/common/img/c/111.png"
+ },
+ {
+  "i": 112,
+  "kind": "cg",
+  "src": "event/sui/cp1/3.png",
+  "out": "/common/img/c/112.png"
+ },
+ {
+  "i": 113,
+  "kind": "cg",
+  "src": "event/sui/cp1/4.png",
+  "out": "/common/img/c/113.png"
+ },
+ {
+  "i": 114,
+  "kind": "cg",
+  "src": "event/sui/cp1/5.png",
+  "out": "/common/img/c/114.png"
+ },
+ {
+  "i": 115,
+  "kind": "cg",
+  "src": "event/sui/cp1/6.png",
+  "out": "/common/img/c/115.png"
+ },
+ {
+  "i": 116,
+  "kind": "cg",
+  "src": "event/sui/cp1/7.png",
+  "out": "/common/img/c/116.png"
+ },
+ {
+  "i": 117,
+  "kind": "cg",
+  "src": "event/sui/cp1/8.png",
+  "out": "/common/img/c/117.png"
+ },
+ {
+  "i": 118,
+  "kind": "sp",
+  "src": "character/翠儿/被绑通常.png",
+  "out": "/common/img/s/118.png"
+ },
+ {
+  "i": 119,
+  "kind": "sp",
+  "src": "character/npc/阌乡小二.png",
+  "out": "/common/img/s/119.png"
+ },
+ {
+  "i": 120,
+  "kind": "bg",
+  "src": "bg/澡堂.png",
+  "out": "/common/img/b/120.png"
+ },
+ {
+  "i": 121,
+  "kind": "sp",
+  "src": "character/琼华/害羞.png",
+  "out": "/common/img/s/121.png"
+ },
+ {
+  "i": 122,
+  "kind": "sp",
+  "src": "character/琼华/非常害羞.png",
+  "out": "/common/img/s/122.png"
+ },
+ {
+  "i": 123,
+  "kind": "sp",
+  "src": "character/琼华/据理力争.png",
+  "out": "/common/img/s/123.png"
+ },
+ {
+  "i": 124,
+  "kind": "sp",
+  "src": "character/翠儿/惊讶.png",
+  "out": "/common/img/s/124.png"
+ },
+ {
+  "i": 125,
+  "kind": "sp",
+  "src": "character/红儿/惊讶.png",
+  "out": "/common/img/s/125.png"
+ },
+ {
+  "i": 126,
+  "kind": "sp",
+  "src": "character/琼华/惊讶.png",
+  "out": "/common/img/s/126.png"
+ },
+ {
+  "i": 127,
+  "kind": "bg",
+  "src": "bg/客栈走廊.png",
+  "out": "/common/img/b/127.png"
+ },
+ {
+  "i": 128,
+  "kind": "bg",
+  "src": "bg/客房.png",
+  "out": "/common/img/b/128.png"
+ },
+ {
+  "i": 129,
+  "kind": "cg",
+  "src": "event/liang/cg7-6.png",
+  "out": "/common/img/c/129.png"
+ },
+ {
+  "i": 130,
+  "kind": "cg",
+  "src": "event/liang/cg7-1.png",
+  "out": "/common/img/c/130.png"
+ },
+ {
+  "i": 131,
+  "kind": "cg",
+  "src": "event/liang/cg7-2.png",
+  "out": "/common/img/c/131.png"
+ },
+ {
+  "i": 132,
+  "kind": "cg",
+  "src": "event/liang/cg7-5.png",
+  "out": "/common/img/c/132.png"
+ },
+ {
+  "i": 133,
+  "kind": "cg",
+  "src": "event/liang/cg7-4.png",
+  "out": "/common/img/c/133.png"
+ },
+ {
+  "i": 134,
+  "kind": "cg",
+  "src": "event/liang/cg7-3.png",
+  "out": "/common/img/c/134.png"
+ },
+ {
+  "i": 135,
+  "kind": "sp",
+  "src": "character/红儿/窘迫.png",
+  "out": "/common/img/s/135.png"
+ },
+ {
+  "i": 136,
+  "kind": "sp",
+  "src": "character/翠儿/疑问.png",
+  "out": "/common/img/s/136.png"
+ },
+ {
+  "i": 137,
+  "kind": "sp",
+  "src": "character/琼华/疑问.png",
+  "out": "/common/img/s/137.png"
+ },
+ {
+  "i": 138,
+  "kind": "sp",
+  "src": "character/满穗/说话a.png",
+  "out": "/common/img/s/138.png"
+ },
+ {
+  "i": 139,
+  "kind": "cg",
+  "src": "event/liang/cg4-1b.png",
+  "out": "/common/img/c/139.png"
+ },
+ {
+  "i": 140,
+  "kind": "cg",
+  "src": "event/liang/cg4-2c.png",
+  "out": "/common/img/c/140.png"
+ },
+ {
+  "i": 141,
+  "kind": "sp",
+  "src": "character/舌头/杀意笑.png",
+  "out": "/common/img/s/141.png"
+ },
+ {
+  "i": 142,
+  "kind": "cg",
+  "src": "event/sui/cp2/1.png",
+  "out": "/common/img/c/142.png"
+ },
+ {
+  "i": 143,
+  "kind": "cg",
+  "src": "event/sui/cp2/2.png",
+  "out": "/common/img/c/143.png"
+ },
+ {
+  "i": 144,
+  "kind": "cg",
+  "src": "event/sui/cp2/3.png",
+  "out": "/common/img/c/144.png"
+ },
+ {
+  "i": 145,
+  "kind": "cg",
+  "src": "event/sui/cp2/4.png",
+  "out": "/common/img/c/145.png"
+ },
+ {
+  "i": 146,
+  "kind": "cg",
+  "src": "event/sui/cp2/5.png",
+  "out": "/common/img/c/146.png"
+ },
+ {
+  "i": 147,
+  "kind": "cg",
+  "src": "event/sui/cp2/6.png",
+  "out": "/common/img/c/147.png"
+ },
+ {
+  "i": 148,
+  "kind": "cg",
+  "src": "event/sui/cp2/7.png",
+  "out": "/common/img/c/148.png"
+ },
+ {
+  "i": 149,
+  "kind": "cg",
+  "src": "event/sui/cp2/8.png",
+  "out": "/common/img/c/149.png"
+ },
+ {
+  "i": 150,
+  "kind": "cg",
+  "src": "event/sui/cp2/9.png",
+  "out": "/common/img/c/150.png"
+ },
+ {
+  "i": 151,
+  "kind": "cg",
+  "src": "event/sui/cp2/10.png",
+  "out": "/common/img/c/151.png"
+ },
+ {
+  "i": 152,
+  "kind": "cg",
+  "src": "event/sui/cp2/11.png",
+  "out": "/common/img/c/152.png"
+ },
+ {
+  "i": 153,
+  "kind": "cg",
+  "src": "event/sui/cp2/12.png",
+  "out": "/common/img/c/153.png"
+ },
+ {
+  "i": 154,
+  "kind": "cg",
+  "src": "event/sui/cp2/13.png",
+  "out": "/common/img/c/154.png"
+ },
+ {
+  "i": 155,
+  "kind": "cg",
+  "src": "event/sui/cp2/14.png",
+  "out": "/common/img/c/155.png"
+ },
+ {
+  "i": 156,
+  "kind": "cg",
+  "src": "event/sui/cp2/15.png",
+  "out": "/common/img/c/156.png"
+ },
+ {
+  "i": 157,
+  "kind": "cg",
+  "src": "event/sui/cp2/16.png",
+  "out": "/common/img/c/157.png"
+ },
+ {
+  "i": 158,
+  "kind": "cg",
+  "src": "event/sui/cp2/17.png",
+  "out": "/common/img/c/158.png"
+ },
+ {
+  "i": 159,
+  "kind": "cg",
+  "src": "event/sui/cp2/18.png",
+  "out": "/common/img/c/159.png"
+ },
+ {
+  "i": 160,
+  "kind": "cg",
+  "src": "event/sui/cp2/19.png",
+  "out": "/common/img/c/160.png"
+ },
+ {
+  "i": 161,
+  "kind": "bg",
+  "src": "bg/陕州街道.png",
+  "out": "/common/img/b/161.png"
+ },
+ {
+  "i": 162,
+  "kind": "sp",
+  "src": "character/满穗/惊讶.png",
+  "out": "/common/img/s/162.png"
+ },
+ {
+  "i": 163,
+  "kind": "cg",
+  "src": "event/liang/cg9-1a.png",
+  "out": "/common/img/c/163.png"
+ },
+ {
+  "i": 164,
+  "kind": "cg",
+  "src": "event/liang/cg9-1b.png",
+  "out": "/common/img/c/164.png"
+ },
+ {
+  "i": 165,
+  "kind": "cg",
+  "src": "event/liang/cg9-1c.png",
+  "out": "/common/img/c/165.png"
+ },
+ {
+  "i": 166,
+  "kind": "cg",
+  "src": "event/liang/cg9-1d.png",
+  "out": "/common/img/c/166.png"
+ },
+ {
+  "i": 167,
+  "kind": "bg",
+  "src": "bg/客房夜.png",
+  "out": "/common/img/b/167.png"
+ },
+ {
+  "i": 168,
+  "kind": "sp",
+  "src": "character/舌头/阴险.png",
+  "out": "/common/img/s/168.png"
+ },
+ {
+  "i": 169,
+  "kind": "bg",
+  "src": "bg/走廊封死.png",
+  "out": "/common/img/b/169.png"
+ },
+ {
+  "i": 170,
+  "kind": "bg",
+  "src": "bg/澡堂干.png",
+  "out": "/common/img/b/170.png"
+ },
+ {
+  "i": 171,
+  "kind": "cg",
+  "src": "event/liang/cg9-2a.png",
+  "out": "/common/img/c/171.png"
+ },
+ {
+  "i": 172,
+  "kind": "cg",
+  "src": "event/liang/cg9-2b.png",
+  "out": "/common/img/c/172.png"
+ },
+ {
+  "i": 173,
+  "kind": "cg",
+  "src": "event/liang/cg9-2c.png",
+  "out": "/common/img/c/173.png"
+ },
+ {
+  "i": 174,
+  "kind": "cg",
+  "src": "event/liang/cg-end2.png",
+  "out": "/common/img/c/174.png"
+ },
+ {
+  "i": 175,
+  "kind": "cg",
+  "src": "event/liang/m10-1.png",
+  "out": "/common/img/c/175.png"
+ },
+ {
+  "i": 176,
+  "kind": "cg",
+  "src": "event/liang/m10-2.png",
+  "out": "/common/img/c/176.png"
+ },
+ {
+  "i": 177,
+  "kind": "cg",
+  "src": "event/liang/cg10-1a.png",
+  "out": "/common/img/c/177.png"
+ },
+ {
+  "i": 178,
+  "kind": "cg",
+  "src": "event/liang/cg10-1b.png",
+  "out": "/common/img/c/178.png"
+ },
+ {
+  "i": 179,
+  "kind": "cg",
+  "src": "event/liang/cg10-1c.png",
+  "out": "/common/img/c/179.png"
+ },
+ {
+  "i": 180,
+  "kind": "sp",
+  "src": "character/满穗/开心含泪.png",
+  "out": "/common/img/s/180.png"
+ },
+ {
+  "i": 181,
+  "kind": "cg",
+  "src": "event/liang/cg10-2a.png",
+  "out": "/common/img/c/181.png"
+ },
+ {
+  "i": 182,
+  "kind": "cg",
+  "src": "event/liang/cg10-2b.png",
+  "out": "/common/img/c/182.png"
+ },
+ {
+  "i": 183,
+  "kind": "cg",
+  "src": "event/liang/cg10-2c.png",
+  "out": "/common/img/c/183.png"
+ },
+ {
+  "i": 184,
+  "kind": "sp",
+  "src": "character/琼华/被绑开心.png",
+  "out": "/common/img/s/184.png"
+ },
+ {
+  "i": 185,
+  "kind": "sp",
+  "src": "character/红儿/被绑通常.png",
+  "out": "/common/img/s/185.png"
+ },
+ {
+  "i": 186,
+  "kind": "sp",
+  "src": "character/npc/瘦子.png",
+  "out": "/common/img/s/186.png"
+ },
+ {
+  "i": 187,
+  "kind": "sp",
+  "src": "character/npc/胖子愤怒.png",
+  "out": "/common/img/s/187.png"
+ },
+ {
+  "i": 188,
+  "kind": "sp",
+  "src": "character/npc/胖子.png",
+  "out": "/common/img/s/188.png"
+ },
+ {
+  "i": 189,
+  "kind": "sp",
+  "src": "character/npc/瘦子微笑.png",
+  "out": "/common/img/s/189.png"
+ },
+ {
+  "i": 190,
+  "kind": "sp",
+  "src": "character/红儿/好奇.png",
+  "out": "/common/img/s/190.png"
+ },
+ {
+  "i": 191,
+  "kind": "sp",
+  "src": "character/红儿/失落.png",
+  "out": "/common/img/s/191.png"
+ },
+ {
+  "i": 192,
+  "kind": "sp",
+  "src": "character/红儿/通常.png",
+  "out": "/common/img/s/192.png"
+ },
+ {
+  "i": 193,
+  "kind": "sp",
+  "src": "character/满穗/疑问a.png",
+  "out": "/common/img/s/193.png"
+ },
+ {
+  "i": 194,
+  "kind": "cg",
+  "src": "event/liang/cg4-2a.png",
+  "out": "/common/img/c/194.png"
+ },
+ {
+  "i": 195,
+  "kind": "sp",
+  "src": "character/琼华/开心.png",
+  "out": "/common/img/s/195.png"
+ },
+ {
+  "i": 196,
+  "kind": "sp",
+  "src": "character/翠儿/通常.png",
+  "out": "/common/img/s/196.png"
+ },
+ {
+  "i": 197,
+  "kind": "cg",
+  "src": "event/liang/cg11-1a.png",
+  "out": "/common/img/c/197.png"
+ },
+ {
+  "i": 198,
+  "kind": "cg",
+  "src": "event/liang/cg4-2d.png",
+  "out": "/common/img/c/198.png"
+ },
+ {
+  "i": 199,
+  "kind": "cg",
+  "src": "event/liang/cg4-2e.png",
+  "out": "/common/img/c/199.png"
+ },
+ {
+  "i": 200,
+  "kind": "sp",
+  "src": "character/满穗/阴脸a.png",
+  "out": "/common/img/s/200.png"
+ },
+ {
+  "i": 201,
+  "kind": "sp",
+  "src": "character/满穗/无奈a.png",
+  "out": "/common/img/s/201.png"
+ },
+ {
+  "i": 202,
+  "kind": "cg",
+  "src": "event/sui/cp3/1.png",
+  "out": "/common/img/c/202.png"
+ },
+ {
+  "i": 203,
+  "kind": "cg",
+  "src": "event/sui/cp3/2.png",
+  "out": "/common/img/c/203.png"
+ },
+ {
+  "i": 204,
+  "kind": "cg",
+  "src": "event/sui/cp3/3.png",
+  "out": "/common/img/c/204.png"
+ },
+ {
+  "i": 205,
+  "kind": "cg",
+  "src": "event/sui/cp3/4.png",
+  "out": "/common/img/c/205.png"
+ },
+ {
+  "i": 206,
+  "kind": "cg",
+  "src": "event/sui/cp3/5.png",
+  "out": "/common/img/c/206.png"
+ },
+ {
+  "i": 207,
+  "kind": "cg",
+  "src": "event/sui/cp3/6.png",
+  "out": "/common/img/c/207.png"
+ },
+ {
+  "i": 208,
+  "kind": "cg",
+  "src": "event/sui/cp3/7.png",
+  "out": "/common/img/c/208.png"
+ },
+ {
+  "i": 209,
+  "kind": "cg",
+  "src": "event/sui/cp3/8.png",
+  "out": "/common/img/c/209.png"
+ },
+ {
+  "i": 210,
+  "kind": "cg",
+  "src": "event/sui/cp3/9.png",
+  "out": "/common/img/c/210.png"
+ },
+ {
+  "i": 211,
+  "kind": "cg",
+  "src": "event/sui/cp3/10.png",
+  "out": "/common/img/c/211.png"
+ },
+ {
+  "i": 212,
+  "kind": "cg",
+  "src": "event/sui/cp3/11.png",
+  "out": "/common/img/c/212.png"
+ },
+ {
+  "i": 213,
+  "kind": "cg",
+  "src": "event/sui/cp3/12.png",
+  "out": "/common/img/c/213.png"
+ },
+ {
+  "i": 214,
+  "kind": "cg",
+  "src": "event/sui/cp3/13.png",
+  "out": "/common/img/c/214.png"
+ },
+ {
+  "i": 215,
+  "kind": "cg",
+  "src": "event/sui/cp3/14.png",
+  "out": "/common/img/c/215.png"
+ },
+ {
+  "i": 216,
+  "kind": "cg",
+  "src": "event/sui/cp3/15.png",
+  "out": "/common/img/c/216.png"
+ },
+ {
+  "i": 217,
+  "kind": "cg",
+  "src": "event/sui/cp3/16.png",
+  "out": "/common/img/c/217.png"
+ },
+ {
+  "i": 218,
+  "kind": "cg",
+  "src": "event/sui/cp3/17.png",
+  "out": "/common/img/c/218.png"
+ },
+ {
+  "i": 219,
+  "kind": "cg",
+  "src": "event/sui/cp3/18.png",
+  "out": "/common/img/c/219.png"
+ },
+ {
+  "i": 220,
+  "kind": "cg",
+  "src": "event/sui/cp3/19.png",
+  "out": "/common/img/c/220.png"
+ },
+ {
+  "i": 221,
+  "kind": "cg",
+  "src": "event/sui/cp3/20.png",
+  "out": "/common/img/c/221.png"
+ },
+ {
+  "i": 222,
+  "kind": "cg",
+  "src": "event/liang/m12-1.png",
+  "out": "/common/img/c/222.png"
+ },
+ {
+  "i": 223,
+  "kind": "cg",
+  "src": "event/liang/m12-2.png",
+  "out": "/common/img/c/223.png"
+ },
+ {
+  "i": 224,
+  "kind": "cg",
+  "src": "event/liang/m12-3.png",
+  "out": "/common/img/c/224.png"
+ },
+ {
+  "i": 225,
+  "kind": "cg",
+  "src": "event/liang/m12-4.png",
+  "out": "/common/img/c/225.png"
+ },
+ {
+  "i": 226,
+  "kind": "cg",
+  "src": "event/liang/m12-6.png",
+  "out": "/common/img/c/226.png"
+ },
+ {
+  "i": 227,
+  "kind": "cg",
+  "src": "event/liang/m12-5.png",
+  "out": "/common/img/c/227.png"
+ },
+ {
+  "i": 228,
+  "kind": "cg",
+  "src": "event/liang/m12-7.png",
+  "out": "/common/img/c/228.png"
+ },
+ {
+  "i": 229,
+  "kind": "cg",
+  "src": "event/liang/m12-8.png",
+  "out": "/common/img/c/229.png"
+ },
+ {
+  "i": 230,
+  "kind": "sp",
+  "src": "character/红儿/睡眼惺忪.png",
+  "out": "/common/img/s/230.png"
+ },
+ {
+  "i": 231,
+  "kind": "sp",
+  "src": "character/翠儿/睡眼惺忪.png",
+  "out": "/common/img/s/231.png"
+ },
+ {
+  "i": 232,
+  "kind": "sp",
+  "src": "character/琼华/睡眼惺忪.png",
+  "out": "/common/img/s/232.png"
+ },
+ {
+  "i": 233,
+  "kind": "bg",
+  "src": "bg/李家村昼.png",
+  "out": "/common/img/b/233.png"
+ },
+ {
+  "i": 234,
+  "kind": "sp",
+  "src": "character/闯王/微笑.png",
+  "out": "/common/img/s/234.png"
+ },
+ {
+  "i": 235,
+  "kind": "sp",
+  "src": "character/闯王/说话.png",
+  "out": "/common/img/s/235.png"
+ },
+ {
+  "i": 236,
+  "kind": "sp",
+  "src": "character/闯王/疑问.png",
+  "out": "/common/img/s/236.png"
+ },
+ {
+  "i": 237,
+  "kind": "sp",
+  "src": "character/闯王/通常.png",
+  "out": "/common/img/s/237.png"
+ },
+ {
+  "i": 238,
+  "kind": "sp",
+  "src": "character/闯王/和善.png",
+  "out": "/common/img/s/238.png"
+ },
+ {
+  "i": 239,
+  "kind": "sp",
+  "src": "character/翠儿/悲伤.png",
+  "out": "/common/img/s/239.png"
+ },
+ {
+  "i": 240,
+  "kind": "sp",
+  "src": "character/闯王/愤怒.png",
+  "out": "/common/img/s/240.png"
+ },
+ {
+  "i": 241,
+  "kind": "sp",
+  "src": "character/npc/反军乙竹棍.png",
+  "out": "/common/img/s/241.png"
+ },
+ {
+  "i": 242,
+  "kind": "cg",
+  "src": "event/liang/cg12-1.png",
+  "out": "/common/img/c/242.png"
+ },
+ {
+  "i": 243,
+  "kind": "sp",
+  "src": "character/闯王/疲惫.png",
+  "out": "/common/img/s/243.png"
+ },
+ {
+  "i": 244,
+  "kind": "sp",
+  "src": "character/闯王/豪放.png",
+  "out": "/common/img/s/244.png"
+ },
+ {
+  "i": 245,
+  "kind": "bg",
+  "src": "bg/客栈外.png",
+  "out": "/common/img/b/245.png"
+ },
+ {
+  "i": 246,
+  "kind": "bg",
+  "src": "bg/客栈2.png",
+  "out": "/common/img/b/246.png"
+ },
+ {
+  "i": 247,
+  "kind": "sp",
+  "src": "character/红儿/张嘴.png",
+  "out": "/common/img/s/247.png"
+ },
+ {
+  "i": 248,
+  "kind": "sp",
+  "src": "character/鸢/严肃.png",
+  "out": "/common/img/s/248.png"
+ },
+ {
+  "i": 249,
+  "kind": "sp",
+  "src": "character/鸢/惊讶.png",
+  "out": "/common/img/s/249.png"
+ },
+ {
+  "i": 250,
+  "kind": "bg",
+  "src": "bg/天空阴.png",
+  "out": "/common/img/b/250.png"
+ },
+ {
+  "i": 251,
+  "kind": "sp",
+  "src": "character/鸢/通常.png",
+  "out": "/common/img/s/251.png"
+ },
+ {
+  "i": 252,
+  "kind": "sp",
+  "src": "character/鸢/微笑.png",
+  "out": "/common/img/s/252.png"
+ },
+ {
+  "i": 253,
+  "kind": "sp",
+  "src": "character/鸢/疑问.png",
+  "out": "/common/img/s/253.png"
+ },
+ {
+  "i": 254,
+  "kind": "sp",
+  "src": "character/鸢/轻笑.png",
+  "out": "/common/img/s/254.png"
+ },
+ {
+  "i": 255,
+  "kind": "bg",
+  "src": "bg/天空黄昏.png",
+  "out": "/common/img/b/255.png"
+ },
+ {
+  "i": 256,
+  "kind": "bg",
+  "src": "bg/后厨.png",
+  "out": "/common/img/b/256.png"
+ },
+ {
+  "i": 257,
+  "kind": "sp",
+  "src": "character/翠儿/生气嘟嘴.png",
+  "out": "/common/img/s/257.png"
+ },
+ {
+  "i": 258,
+  "kind": "cg",
+  "src": "event/liang/cg13-1a.png",
+  "out": "/common/img/c/258.png"
+ },
+ {
+  "i": 259,
+  "kind": "cg",
+  "src": "event/liang/cg13-1b.png",
+  "out": "/common/img/c/259.png"
+ },
+ {
+  "i": 260,
+  "kind": "cg",
+  "src": "event/liang/cg13-1c.png",
+  "out": "/common/img/c/260.png"
+ },
+ {
+  "i": 261,
+  "kind": "sp",
+  "src": "character/红儿/哭泣.png",
+  "out": "/common/img/s/261.png"
+ },
+ {
+  "i": 262,
+  "kind": "sp",
+  "src": "character/琼华/哭泣.png",
+  "out": "/common/img/s/262.png"
+ },
+ {
+  "i": 263,
+  "kind": "sp",
+  "src": "character/满穗/睡眼惺忪.png",
+  "out": "/common/img/s/263.png"
+ },
+ {
+  "i": 264,
+  "kind": "bg",
+  "src": "bg/马车内.png",
+  "out": "/common/img/b/264.png"
+ },
+ {
+  "i": 265,
+  "kind": "cg",
+  "src": "event/liang/m-end-c0.png",
+  "out": "/common/img/c/265.png"
+ },
+ {
+  "i": 266,
+  "kind": "cg",
+  "src": "event/liang/m-end-c1.png",
+  "out": "/common/img/c/266.png"
+ },
+ {
+  "i": 267,
+  "kind": "cg",
+  "src": "event/liang/m-end-c2.png",
+  "out": "/common/img/c/267.png"
+ },
+ {
+  "i": 268,
+  "kind": "cg",
+  "src": "event/liang/m-end-c3.png",
+  "out": "/common/img/c/268.png"
+ },
+ {
+  "i": 269,
+  "kind": "cg",
+  "src": "event/liang/m-end-c5.png",
+  "out": "/common/img/c/269.png"
+ },
+ {
+  "i": 270,
+  "kind": "cg",
+  "src": "event/liang/m-end5-1.png",
+  "out": "/common/img/c/270.png"
+ },
+ {
+  "i": 271,
+  "kind": "cg",
+  "src": "event/liang/cg-end3a.png",
+  "out": "/common/img/c/271.png"
+ },
+ {
+  "i": 272,
+  "kind": "cg",
+  "src": "event/liang/cg-end3b.png",
+  "out": "/common/img/c/272.png"
+ },
+ {
+  "i": 273,
+  "kind": "sp",
+  "src": "character/满穗/生气低垂a.png",
+  "out": "/common/img/s/273.png"
+ },
+ {
+  "i": 274,
+  "kind": "sp",
+  "src": "character/满穗/生气低垂.png",
+  "out": "/common/img/s/274.png"
+ },
+ {
+  "i": 275,
+  "kind": "sp",
+  "src": "character/翠儿/哭泣.png",
+  "out": "/common/img/s/275.png"
+ },
+ {
+  "i": 276,
+  "kind": "cg",
+  "src": "event/liang/cg14-1.png",
+  "out": "/common/img/c/276.png"
+ },
+ {
+  "i": 277,
+  "kind": "cg",
+  "src": "event/liang/cg14-2a.png",
+  "out": "/common/img/c/277.png"
+ },
+ {
+  "i": 278,
+  "kind": "cg",
+  "src": "event/liang/cg14-2b.png",
+  "out": "/common/img/c/278.png"
+ },
+ {
+  "i": 279,
+  "kind": "cg",
+  "src": "event/liang/cg14-2c.png",
+  "out": "/common/img/c/279.png"
+ },
+ {
+  "i": 280,
+  "kind": "cg",
+  "src": "event/sui/cp4/1.png",
+  "out": "/common/img/c/280.png"
+ },
+ {
+  "i": 281,
+  "kind": "cg",
+  "src": "event/sui/cp4/2.png",
+  "out": "/common/img/c/281.png"
+ },
+ {
+  "i": 282,
+  "kind": "cg",
+  "src": "event/sui/cp4/3.png",
+  "out": "/common/img/c/282.png"
+ },
+ {
+  "i": 283,
+  "kind": "cg",
+  "src": "event/sui/cp4/4.png",
+  "out": "/common/img/c/283.png"
+ },
+ {
+  "i": 284,
+  "kind": "cg",
+  "src": "event/sui/cp4/5.png",
+  "out": "/common/img/c/284.png"
+ },
+ {
+  "i": 285,
+  "kind": "cg",
+  "src": "event/sui/cp4/6.png",
+  "out": "/common/img/c/285.png"
+ },
+ {
+  "i": 286,
+  "kind": "cg",
+  "src": "event/sui/cp4/7.png",
+  "out": "/common/img/c/286.png"
+ },
+ {
+  "i": 287,
+  "kind": "cg",
+  "src": "event/sui/cp4/8.png",
+  "out": "/common/img/c/287.png"
+ },
+ {
+  "i": 288,
+  "kind": "cg",
+  "src": "event/sui/cp4/9.png",
+  "out": "/common/img/c/288.png"
+ },
+ {
+  "i": 289,
+  "kind": "cg",
+  "src": "event/sui/cp4/10.png",
+  "out": "/common/img/c/289.png"
+ },
+ {
+  "i": 290,
+  "kind": "cg",
+  "src": "event/sui/cp4/11.png",
+  "out": "/common/img/c/290.png"
+ },
+ {
+  "i": 291,
+  "kind": "cg",
+  "src": "event/sui/cp4/12.png",
+  "out": "/common/img/c/291.png"
+ },
+ {
+  "i": 292,
+  "kind": "cg",
+  "src": "event/sui/cp4/13.png",
+  "out": "/common/img/c/292.png"
+ },
+ {
+  "i": 293,
+  "kind": "cg",
+  "src": "event/sui/cp4/14.png",
+  "out": "/common/img/c/293.png"
+ },
+ {
+  "i": 294,
+  "kind": "cg",
+  "src": "event/sui/cp4/15.png",
+  "out": "/common/img/c/294.png"
+ },
+ {
+  "i": 295,
+  "kind": "cg",
+  "src": "event/sui/cp4/16.png",
+  "out": "/common/img/c/295.png"
+ },
+ {
+  "i": 296,
+  "kind": "cg",
+  "src": "event/sui/cp4/17.png",
+  "out": "/common/img/c/296.png"
+ },
+ {
+  "i": 297,
+  "kind": "cg",
+  "src": "event/sui/cp4/18.png",
+  "out": "/common/img/c/297.png"
+ },
+ {
+  "i": 298,
+  "kind": "cg",
+  "src": "event/sui/cp4/19.png",
+  "out": "/common/img/c/298.png"
+ },
+ {
+  "i": 299,
+  "kind": "bg",
+  "src": "bg/洛阳街道.png",
+  "out": "/common/img/b/299.png"
+ },
+ {
+  "i": 300,
+  "kind": "sp",
+  "src": "character/npc/洛阳店小二.png",
+  "out": "/common/img/s/300.png"
+ },
+ {
+  "i": 301,
+  "kind": "sp",
+  "src": "character/满穗/窘迫a.png",
+  "out": "/common/img/s/301.png"
+ },
+ {
+  "i": 302,
+  "kind": "sp",
+  "src": "character/满穗/伤心a.png",
+  "out": "/common/img/s/302.png"
+ },
+ {
+  "i": 303,
+  "kind": "bg",
+  "src": "bg/福王府前.png",
+  "out": "/common/img/b/303.png"
+ },
+ {
+  "i": 304,
+  "kind": "bg",
+  "src": "bg/洛阳街道夜.png",
+  "out": "/common/img/b/304.png"
+ },
+ {
+  "i": 305,
+  "kind": "bg",
+  "src": "bg/洛阳河边小道夜.png",
+  "out": "/common/img/b/305.png"
+ },
+ {
+  "i": 306,
+  "kind": "sp",
+  "src": "character/npc/对眼乞丐带刀.png",
+  "out": "/common/img/s/306.png"
+ },
+ {
+  "i": 307,
+  "kind": "sp",
+  "src": "character/npc/眨眼乞丐带木棒.png",
+  "out": "/common/img/s/307.png"
+ },
+ {
+  "i": 308,
+  "kind": "sp",
+  "src": "character/npc/眨眼乞丐.png",
+  "out": "/common/img/s/308.png"
+ },
+ {
+  "i": 309,
+  "kind": "sp",
+  "src": "character/乞丐女孩/哭泣.png",
+  "out": "/common/img/s/309.png"
+ },
+ {
+  "i": 310,
+  "kind": "sp",
+  "src": "character/乞丐女孩/通常.png",
+  "out": "/common/img/s/310.png"
+ },
+ {
+  "i": 311,
+  "kind": "sp",
+  "src": "character/npc/对眼乞丐.png",
+  "out": "/common/img/s/311.png"
+ },
+ {
+  "i": 312,
+  "kind": "sp",
+  "src": "character/乞丐女孩/开心.png",
+  "out": "/common/img/s/312.png"
+ },
+ {
+  "i": 313,
+  "kind": "bg",
+  "src": "bg/洛阳街道烟花.png",
+  "out": "/common/img/b/313.png"
+ },
+ {
+  "i": 314,
+  "kind": "cg",
+  "src": "event/liang/cg15-1.png",
+  "out": "/common/img/c/314.png"
+ },
+ {
+  "i": 315,
+  "kind": "cg",
+  "src": "event/sui/cp5/1.png",
+  "out": "/common/img/c/315.png"
+ },
+ {
+  "i": 316,
+  "kind": "cg",
+  "src": "event/sui/cp5/2.png",
+  "out": "/common/img/c/316.png"
+ },
+ {
+  "i": 317,
+  "kind": "cg",
+  "src": "event/sui/cp5/3.png",
+  "out": "/common/img/c/317.png"
+ },
+ {
+  "i": 318,
+  "kind": "cg",
+  "src": "event/sui/cp5/4.png",
+  "out": "/common/img/c/318.png"
+ },
+ {
+  "i": 319,
+  "kind": "cg",
+  "src": "event/sui/cp5/5.png",
+  "out": "/common/img/c/319.png"
+ },
+ {
+  "i": 320,
+  "kind": "cg",
+  "src": "event/sui/cp5/6.png",
+  "out": "/common/img/c/320.png"
+ },
+ {
+  "i": 321,
+  "kind": "cg",
+  "src": "event/sui/cp5/7.png",
+  "out": "/common/img/c/321.png"
+ },
+ {
+  "i": 322,
+  "kind": "cg",
+  "src": "event/sui/cp5/8.png",
+  "out": "/common/img/c/322.png"
+ },
+ {
+  "i": 323,
+  "kind": "cg",
+  "src": "event/sui/cp5/9.png",
+  "out": "/common/img/c/323.png"
+ },
+ {
+  "i": 324,
+  "kind": "cg",
+  "src": "event/sui/cp5/10.png",
+  "out": "/common/img/c/324.png"
+ },
+ {
+  "i": 325,
+  "kind": "cg",
+  "src": "event/sui/cp5/11.png",
+  "out": "/common/img/c/325.png"
+ },
+ {
+  "i": 326,
+  "kind": "cg",
+  "src": "event/sui/cp5/12.png",
+  "out": "/common/img/c/326.png"
+ },
+ {
+  "i": 327,
+  "kind": "cg",
+  "src": "event/sui/cp5/13.png",
+  "out": "/common/img/c/327.png"
+ },
+ {
+  "i": 328,
+  "kind": "cg",
+  "src": "event/sui/cp5/14.png",
+  "out": "/common/img/c/328.png"
+ },
+ {
+  "i": 329,
+  "kind": "cg",
+  "src": "event/sui/cp5/15.png",
+  "out": "/common/img/c/329.png"
+ },
+ {
+  "i": 330,
+  "kind": "cg",
+  "src": "event/sui/cp5/16.png",
+  "out": "/common/img/c/330.png"
+ },
+ {
+  "i": 331,
+  "kind": "cg",
+  "src": "event/sui/cp5/17.png",
+  "out": "/common/img/c/331.png"
+ },
+ {
+  "i": 332,
+  "kind": "cg",
+  "src": "event/sui/cp5/18.png",
+  "out": "/common/img/c/332.png"
+ },
+ {
+  "i": 333,
+  "kind": "cg",
+  "src": "event/sui/cp5/19.png",
+  "out": "/common/img/c/333.png"
+ },
+ {
+  "i": 334,
+  "kind": "cg",
+  "src": "event/sui/cp5/20.png",
+  "out": "/common/img/c/334.png"
+ },
+ {
+  "i": 335,
+  "kind": "cg",
+  "src": "event/sui/cp5/21.png",
+  "out": "/common/img/c/335.png"
+ },
+ {
+  "i": 336,
+  "kind": "cg",
+  "src": "event/liang/m-end-c4.png",
+  "out": "/common/img/c/336.png"
+ },
+ {
+  "i": 337,
+  "kind": "bg",
+  "src": "bg/洛阳河边小道.png",
+  "out": "/common/img/b/337.png"
+ },
+ {
+  "i": 338,
+  "kind": "cg",
+  "src": "event/liang/cg-end4a.png",
+  "out": "/common/img/c/338.png"
+ },
+ {
+  "i": 339,
+  "kind": "cg",
+  "src": "event/liang/cg-end4b.png",
+  "out": "/common/img/c/339.png"
+ },
+ {
+  "i": 340,
+  "kind": "cg",
+  "src": "event/liang/cg-end5.png",
+  "out": "/common/img/c/340.png"
+ },
+ {
+  "i": 341,
+  "kind": "cg",
+  "src": "event/liang/m-end6-1.png",
+  "out": "/common/img/c/341.png"
+ },
+ {
+  "i": 342,
+  "kind": "cg",
+  "src": "event/liang/m-end6-2.png",
+  "out": "/common/img/c/342.png"
+ },
+ {
+  "i": 343,
+  "kind": "cg",
+  "src": "event/liang/m-end6-3.png",
+  "out": "/common/img/c/343.png"
+ },
+ {
+  "i": 344,
+  "kind": "cg",
+  "src": "event/liang/m-end6-4.png",
+  "out": "/common/img/c/344.png"
+ },
+ {
+  "i": 345,
+  "kind": "bg",
+  "src": "bg/城内湖.png",
+  "out": "/common/img/b/345.png"
+ },
+ {
+  "i": 346,
+  "kind": "cg",
+  "src": "event/liang/cg-end6.png",
+  "out": "/common/img/c/346.png"
+ },
+ {
+  "i": 347,
+  "kind": "cg",
+  "src": "event/sui/cp6/1.png",
+  "out": "/common/img/c/347.png"
+ },
+ {
+  "i": 348,
+  "kind": "cg",
+  "src": "event/sui/cp6/2.png",
+  "out": "/common/img/c/348.png"
+ },
+ {
+  "i": 349,
+  "kind": "cg",
+  "src": "event/sui/cp6/3.png",
+  "out": "/common/img/c/349.png"
+ },
+ {
+  "i": 350,
+  "kind": "cg",
+  "src": "event/sui/cp6/4.png",
+  "out": "/common/img/c/350.png"
+ },
+ {
+  "i": 351,
+  "kind": "cg",
+  "src": "event/sui/cp6/5.png",
+  "out": "/common/img/c/351.png"
+ },
+ {
+  "i": 352,
+  "kind": "cg",
+  "src": "event/sui/cp6/6.png",
+  "out": "/common/img/c/352.png"
+ },
+ {
+  "i": 353,
+  "kind": "cg",
+  "src": "event/sui/cp6/7.png",
+  "out": "/common/img/c/353.png"
+ },
+ {
+  "i": 354,
+  "kind": "cg",
+  "src": "event/sui/cp6/8.png",
+  "out": "/common/img/c/354.png"
+ },
+ {
+  "i": 355,
+  "kind": "cg",
+  "src": "event/sui/cp6/9.png",
+  "out": "/common/img/c/355.png"
+ },
+ {
+  "i": 356,
+  "kind": "cg",
+  "src": "event/sui/cp6/10.png",
+  "out": "/common/img/c/356.png"
+ },
+ {
+  "i": 357,
+  "kind": "cg",
+  "src": "event/sui/cp6/11.png",
+  "out": "/common/img/c/357.png"
+ },
+ {
+  "i": 358,
+  "kind": "cg",
+  "src": "event/sui/cp6/12.png",
+  "out": "/common/img/c/358.png"
+ },
+ {
+  "i": 359,
+  "kind": "cg",
+  "src": "event/sui/cp6/13.png",
+  "out": "/common/img/c/359.png"
+ },
+ {
+  "i": 360,
+  "kind": "cg",
+  "src": "event/sui/cp6/14.png",
+  "out": "/common/img/c/360.png"
+ },
+ {
+  "i": 361,
+  "kind": "cg",
+  "src": "event/sui/cp7/1.png",
+  "out": "/common/img/c/361.png"
+ },
+ {
+  "i": 362,
+  "kind": "cg",
+  "src": "event/sui/cp7/2.png",
+  "out": "/common/img/c/362.png"
+ },
+ {
+  "i": 363,
+  "kind": "cg",
+  "src": "event/sui/cp7/3.png",
+  "out": "/common/img/c/363.png"
+ },
+ {
+  "i": 364,
+  "kind": "cg",
+  "src": "event/sui/cp7/4.png",
+  "out": "/common/img/c/364.png"
+ },
+ {
+  "i": 365,
+  "kind": "cg",
+  "src": "event/sui/cp7/5.png",
+  "out": "/common/img/c/365.png"
+ },
+ {
+  "i": 366,
+  "kind": "cg",
+  "src": "event/sui/cp7/6.png",
+  "out": "/common/img/c/366.png"
+ },
+ {
+  "i": 367,
+  "kind": "cg",
+  "src": "event/sui/cp7/7.png",
+  "out": "/common/img/c/367.png"
+ },
+ {
+  "i": 368,
+  "kind": "cg",
+  "src": "event/sui/cp7/8.png",
+  "out": "/common/img/c/368.png"
+ },
+ {
+  "i": 369,
+  "kind": "cg",
+  "src": "event/sui/cp7/9.png",
+  "out": "/common/img/c/369.png"
+ },
+ {
+  "i": 370,
+  "kind": "cg",
+  "src": "event/sui/cp7/10.png",
+  "out": "/common/img/c/370.png"
+ },
+ {
+  "i": 371,
+  "kind": "cg",
+  "src": "event/sui/cp7/11.png",
+  "out": "/common/img/c/371.png"
+ },
+ {
+  "i": 372,
+  "kind": "cg",
+  "src": "event/sui/cp7/12.png",
+  "out": "/common/img/c/372.png"
+ },
+ {
+  "i": 373,
+  "kind": "cg",
+  "src": "event/sui/cp7/13.png",
+  "out": "/common/img/c/373.png"
+ },
+ {
+  "i": 374,
+  "kind": "cg",
+  "src": "event/sui/cp7/14.png",
+  "out": "/common/img/c/374.png"
+ },
+ {
+  "i": 375,
+  "kind": "cg",
+  "src": "event/sui/cp7/15.png",
+  "out": "/common/img/c/375.png"
+ },
+ {
+  "i": 376,
+  "kind": "cg",
+  "src": "event/liang/m-end7-1.png",
+  "out": "/common/img/c/376.png"
+ },
+ {
+  "i": 377,
+  "kind": "cg",
+  "src": "event/liang/cg-end7-1.png",
+  "out": "/common/img/c/377.png"
+ },
+ {
+  "i": 378,
+  "kind": "cg",
+  "src": "event/liang/cg-end7-2a.png",
+  "out": "/common/img/c/378.png"
+ },
+ {
+  "i": 379,
+  "kind": "cg",
+  "src": "event/liang/cg-end7-2b.png",
+  "out": "/common/img/c/379.png"
+ },
+ {
+  "i": 380,
+  "kind": "sp",
+  "src": "character/满穗/哭完生气咬牙.png",
+  "out": "/common/img/s/380.png"
+ },
+ {
+  "i": 381,
+  "kind": "sp",
+  "src": "character/豚妖/阴影.png",
+  "out": "/common/img/s/381.png"
+ },
+ {
+  "i": 382,
+  "kind": "sp",
+  "src": "character/满穗/含泪a.png",
+  "out": "/common/img/s/382.png"
+ },
+ {
+  "i": 383,
+  "kind": "bg",
+  "src": "bg/城破.png",
+  "out": "/common/img/b/383.png"
+ },
+ {
+  "i": 384,
+  "kind": "sp",
+  "src": "character/豚妖/衣服破烂惊恐.png",
+  "out": "/common/img/s/384.png"
+ },
+ {
+  "i": 385,
+  "kind": "cg",
+  "src": "event/liang/cg-end8-1.png",
+  "out": "/common/img/c/385.png"
+ },
+ {
+  "i": 386,
+  "kind": "bg",
+  "src": "bg/瀍河河边无雨.png",
+  "out": "/common/img/b/386.png"
+ },
+ {
+  "i": 387,
+  "kind": "bg",
+  "src": "bg/瀍河河边.png",
+  "out": "/common/img/b/387.png"
+ },
+ {
+  "i": 388,
+  "kind": "bg",
+  "src": "bg/瀍河河边船.png",
+  "out": "/common/img/b/388.png"
+ },
+ {
+  "i": 389,
+  "kind": "cg",
+  "src": "event/liang/cg-end8-2.png",
+  "out": "/common/img/c/389.png"
+ },
+ {
+  "i": 390,
+  "kind": "cg",
+  "src": "event/liang/cg-end8-3.png",
+  "out": "/common/img/c/390.png"
+ },
+ {
+  "i": 391,
+  "kind": "bg",
+  "src": "bg/客房傍晚.png",
+  "out": "/common/img/b/391.png"
+ },
+ {
+  "i": 392,
+  "kind": "sp",
+  "src": "character/黑胖子/通常.png",
+  "out": "/common/img/s/392.png"
+ },
+ {
+  "i": 393,
+  "kind": "sp",
+  "src": "character/黑胖子/惊讶.png",
+  "out": "/common/img/s/393.png"
+ },
+ {
+  "i": 394,
+  "kind": "sp",
+  "src": "character/黑胖子/微笑.png",
+  "out": "/common/img/s/394.png"
+ },
+ {
+  "i": 395,
+  "kind": "bg",
+  "src": "bg/福王府后花园.png",
+  "out": "/common/img/b/395.png"
+ },
+ {
+  "i": 396,
+  "kind": "bg",
+  "src": "bg/雅乐殿3.png",
+  "out": "/common/img/b/396.png"
+ },
+ {
+  "i": 397,
+  "kind": "bg",
+  "src": "bg/雅乐殿.png",
+  "out": "/common/img/b/397.png"
+ },
+ {
+  "i": 398,
+  "kind": "bg",
+  "src": "bg/雅乐殿1.png",
+  "out": "/common/img/b/398.png"
+ },
+ {
+  "i": 399,
+  "kind": "bg",
+  "src": "bg/雅乐殿2.png",
+  "out": "/common/img/b/399.png"
+ },
+ {
+  "i": 400,
+  "kind": "sp",
+  "src": "character/豚妖/通常.png",
+  "out": "/common/img/s/400.png"
+ },
+ {
+  "i": 401,
+  "kind": "sp",
+  "src": "character/豚妖/邪笑.png",
+  "out": "/common/img/s/401.png"
+ },
+ {
+  "i": 402,
+  "kind": "sp",
+  "src": "character/豚妖/大笑.png",
+  "out": "/common/img/s/402.png"
+ },
+ {
+  "i": 403,
+  "kind": "sp",
+  "src": "character/满穗/脸红a.png",
+  "out": "/common/img/s/403.png"
+ },
+ {
+  "i": 404,
+  "kind": "sp",
+  "src": "character/豚妖/阴沉着脸.png",
+  "out": "/common/img/s/404.png"
+ },
+ {
+  "i": 405,
+  "kind": "sp",
+  "src": "character/黑胖子/愤怒.png",
+  "out": "/common/img/s/405.png"
+ },
+ {
+  "i": 406,
+  "kind": "sp",
+  "src": "character/豚妖/腹部插刀愤怒.png",
+  "out": "/common/img/s/406.png"
+ },
+ {
+  "i": 407,
+  "kind": "cg",
+  "src": "event/liang/cg-end9-1.png",
+  "out": "/common/img/c/407.png"
+ },
+ {
+  "i": 408,
+  "kind": "cg",
+  "src": "event/liang/cg-end9-2a.png",
+  "out": "/common/img/c/408.png"
+ },
+ {
+  "i": 409,
+  "kind": "cg",
+  "src": "event/liang/cg-end9-3.png",
+  "out": "/common/img/c/409.png"
+ },
+ {
+  "i": 410,
+  "kind": "cg",
+  "src": "event/liang/cg-end9-4.png",
+  "out": "/common/img/c/410.png"
+ },
+ {
+  "i": 411,
+  "kind": "cg",
+  "src": "event/liang/cg-end9-2b.png",
+  "out": "/common/img/c/411.png"
+ }
+]

@@ -1,0 +1,133 @@
+<template>
+  <div class="page" onswipe="ban">
+    <image class="pagebg" src="/common/backdrop.png"></image>
+    <text class="title">章节选择</text>
+    <text class="sub">共 {{count}} 章 · 上下滑动</text>
+
+    <list id="chap-list" class="lst" bounces="true" onswipe="ban">
+      <list-item class="item" for="{{rows}}" tid="cid" onclick="pick($idx)" onswipe="ban">
+        <div class="card">
+          <text class="no">{{$item.no}}</text>
+          <text class="nm">{{$item.name}}</text>
+          <text class="mk">{{$item.mark}}</text>
+        </div>
+      </list-item>
+    </list>
+
+    <div class="back" onclick="back" onswipe="ban"><text class="btn-t">返回</text></div>
+  </div>
+</template>
+
+<style>
+  .page { width: 212px; height: 520px; background-color: #0b0806; position: relative; overflow: hidden; }
+  .pagebg { position: absolute; top: 0px; left: 0px; width: 212px; height: 520px; object-fit: cover; }
+  .title { position: absolute; top: 22px; left: 0px; width: 212px; text-align: center;
+           font-size: 18px; color: #e6c08a; font-weight: bold; }
+  .sub { position: absolute; top: 48px; left: 0px; width: 212px; text-align: center;
+         font-size: 11px; color: #a99a8c; }
+
+  .lst { position: absolute; top: 64px; left: 0px; width: 212px; height: 384px; }
+
+  .item { width: 212px; height: 62px; }
+  .card { width: 186px; height: 54px; margin-left: 13px; margin-top: 4px; border-radius: 12px;
+          background-color: rgba(36, 26, 21, 0.66); flex-direction: row; align-items: center;
+          padding-left: 12px; padding-right: 10px; }
+  .no { font-size: 13px; color: #c0926a; width: 28px; }
+  .nm { font-size: 16px; color: #f6ecd8; width: 130px; lines: 1; }
+  .mk { font-size: 13px; color: #d8b06a; width: 14px; }
+
+  .back { position: absolute; top: 448px; left: 26px; width: 160px; height: 38px;
+          border-radius: 19px; background-color: rgba(42, 29, 23, 0.78);
+          align-items: center; justify-content: center; }
+  .btn-t { font-size: 16px; color: #f6ecd8; }
+</style>
+
+<script>
+import router from '@system.router'
+import file from '@system.file'
+import { loadAutoSave, loadCleared } from '../../common/reader.js'
+
+const SAVE_MAGIC = 'starveling-band-1'
+
+export default {
+  // 统一用 protected，不要用 data（两者不能共存，运行时会抛错）
+  protected: {
+    rows: [],
+    count: 0
+  },
+
+  onInit() {
+    this.starts = []
+    this.rowOf = {}
+    this.curChap = -1
+    this.cleared = false
+    // 先看自动存档，把「读到哪了」标出来并自动滚过去
+    loadAutoSave((d) => {
+      if (d && d.magic === SAVE_MAGIC && typeof d.chapter === 'number' && d.chapter >= 0) {
+        this.curChap = d.chapter
+      }
+      loadCleared((ok) => {
+        this.cleared = ok
+        this.loadIndex()
+      })
+    })
+  },
+
+  loadIndex() {
+    file.readText({
+      uri: '/common/story/index.txt',
+      success: (data) => {
+        let idx = null
+        try { idx = JSON.parse(data.text) } catch (e) { idx = null }
+        if (!idx || !idx.chapters) {
+          this.rows = [{ no: '!', name: '剧本索引损坏', mark: '' }]
+          return
+        }
+        const rows = []
+        this.starts = []
+        this.rowOf = {}
+        const list = idx.chapters
+        for (let i = 0; i < list.length; i++) {
+          const c = list[i]
+          // 结局章不露出（结局要玩出来，不能直接跳）
+          if (c.hide) continue
+          if (c.need && !this.cleared) continue
+          this.rowOf[i] = rows.length
+          rows.push({
+            no: String(rows.length + 1),
+            name: c.title,
+            mark: i === this.curChap ? '▶' : ''
+          })
+          this.starts.push(c.start)
+        }
+        this.rows = rows
+        this.count = rows.length
+        if (this.curChap > 0) this.scrollToCurrent()
+      },
+      fail: () => { this.rows = [{ no: '!', name: '读取剧本索引失败', mark: '' }] }
+    })
+  },
+
+  scrollToCurrent() {
+    this.$nextTick(() => {
+      try {
+        const el = this.$element('chap-list')
+        const row = this.rowOf[this.curChap]
+        if (el && typeof el.scrollTo === 'function' && row !== undefined) {
+          el.scrollTo({ index: row, behavior: 'instant' })
+        }
+      } catch (e) {}
+    })
+  },
+
+  ban() {},
+
+  pick(i) {
+    const at = this.starts[i]
+    if (at === undefined) return
+    router.replace({ uri: 'pages/game', params: { at: String(at) } })
+  },
+
+  back() { router.back() }
+}
+</script>

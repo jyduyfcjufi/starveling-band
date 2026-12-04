@@ -1,0 +1,190 @@
+<template>
+  <div class="page" onswipe="ban">
+    <!-- 彩蛋触发点：连点「关于」7 次 -->
+    <text class="title" onclick="tapTitle" onswipe="ban">关于</text>
+    <text class="dots">{{dots}}</text>
+    <text class="sub">饿殍：明末千里行 · 手环版 v{{ver}}</text>
+
+    <list id="about-list" class="lst" bounces="true" onswipe="ban">
+      <list-item class="item" for="{{rows}}" tid="ab">
+        <div class="card">
+          <text class="{{$item.c}}">{{$item.t}}</text>
+        </div>
+      </list-item>
+    </list>
+
+    <div class="back" onclick="back" onswipe="ban"><text class="btn-t">返回</text></div>
+
+    <!-- 彩蛋菜单 -->
+    <div class="mask" if="{{eggOpen}}"></div>
+    <div class="egg" if="{{eggOpen}}">
+      <text class="egg-t">？？？</text>
+      <div class="egg-b" onclick="unlockCg" onswipe="ban"><text class="egg-bt">解锁 · 全部 CG</text></div>
+      <div class="egg-b" onclick="unlockEnd" onswipe="ban"><text class="egg-bt">标记 · 已通关</text></div>
+      <div class="egg-b" onclick="resetProgress" onswipe="ban"><text class="egg-bt">清除 · 周目进度</text></div>
+      <div class="egg-b egg-c" onclick="closeEgg" onswipe="ban"><text class="egg-bt">关闭</text></div>
+    </div>
+  </div>
+</template>
+
+<style>
+  .page { width: 212px; height: 520px; background-color: #100c0a; position: relative; overflow: hidden; }
+  .title { position: absolute; top: 22px; left: 0px; width: 212px; text-align: center;
+           font-size: 15px; color: #e6c08a; font-weight: bold; }
+  .dots { position: absolute; top: 24px; left: 176px; width: 26px; font-size: 11px;
+          color: #d8b06a; }
+  .sub { position: absolute; top: 44px; left: 0px; width: 212px; text-align: center;
+         font-size: 9px; color: #9a8b7d; }
+
+  /* 可滚动文本页：每行 21px，三种样式高度一致 */
+  .lst { position: absolute; top: 60px; left: 0px; width: 212px; height: 386px; }
+  .item { width: 212px; height: 21px; }
+  .card { width: 212px; height: 21px; flex-direction: row; align-items: center;
+          padding-left: 14px; }
+  .r-p { width: 184px; font-size: 11px; color: #d6c6b4; lines: 1; }
+  .r-s { width: 184px; font-size: 11px; color: #d8a86a; lines: 1; }
+  .r-g { width: 184px; font-size: 5px; color: #100c0a; }
+
+  .back { position: absolute; top: 452px; left: 36px; width: 140px; height: 34px;
+          border-radius: 17px; background-color: #2a1d17;
+          align-items: center; justify-content: center; }
+  .btn-t { font-size: 14px; color: #f1e6d4; }
+
+  .mask { position: absolute; top: 0px; left: 0px; width: 212px; height: 520px;
+          background-color: rgba(6, 4, 3, 0.74); }
+  .egg { position: absolute; top: 118px; left: 20px; width: 172px; height: 236px;
+         background-color: #241a15; border-radius: 14px; flex-direction: column;
+         align-items: center; padding-top: 12px; }
+  .egg-t { font-size: 13px; color: #d8a86a; margin-bottom: 10px; }
+  .egg-b { width: 148px; height: 34px; border-radius: 17px; background-color: #33241c;
+           align-items: center; justify-content: center; margin-bottom: 7px; }
+  .egg-c { background-color: #251a15; margin-top: 3px; }
+  .egg-bt { font-size: 12px; color: #f1e6d4; }
+</style>
+
+<script>
+import router from '@system.router'
+import prompt from '@system.prompt'
+import { wrapText, markCleared, saveSeen, clearProgress } from '../../common/reader.js'
+import { CGG } from '../../common/cglist.js'
+
+// 必须和 src/manifest.json 的 versionName 一致，tools/build.js 会核对
+const APP_VER = '1.0.0'
+
+// 字号 11、可用宽 184 → 16 个字一行
+const CPL = 16
+
+const ABOUT = [
+  ['s', '故事'],
+  ['p', '崇祯元年，陕西大旱。'],
+  ['p', '良是流民里的一匹「狼」：替人牵羊、宰羊，拿钱办事，不问来路。'],
+  ['g', ''],
+  ['p', '这一次的「羊」，是四个要被送去洛阳的女孩。其中一个叫满穗，话不多，眼睛太亮。'],
+  ['g', ''],
+  ['p', '从华州到洛阳，千里旱路。狼与羊同行，谁在骗谁，谁又先动了恻隐之心，路会给出答案。'],
+  ['g', ''],
+  ['p', '「良」意为善。可这世道，善字太轻了。'],
+  ['g', ''],
+  ['s', '结局'],
+  ['p', '真结局 · 同生：两个人一起活下来，走进一个新的世道。'],
+  ['g', ''],
+  ['p', '真结局 · 共死：如果活不成，就一起留在这一夜。'],
+  ['g', ''],
+  ['p', '另有半途而死、狼杀、报应、无言、快逃、不见、饿殍等中途结局，取决于一路上的选择。'],
+  ['g', ''],
+  ['s', '版权'],
+  ['p', '本应用是非官方、非商业的个人移植，与原作开发方无关联，也未获授权。'],
+  ['g', ''],
+  ['p', '剧本文字与全部美术资源版权归《饿殍：明末千里行》原作开发方所有，素材仅用于学习交流，请勿商用。如有侵权请联系删除。'],
+  ['g', ''],
+  ['s', '代码'],
+  ['p', '移植代码以 MIT 协议开源，详见仓库根目录 LICENSE。'],
+  ['g', ''],
+  ['p', '引擎基于 GalGod 手环版的阅读器改造：分块流式读取、运行时按字号分页、storage 存档。'],
+]
+
+export default {
+  // 统一用 protected，不要用 data（两者不能共存，运行时会抛错）
+  protected: {
+    rows: [],
+    ver: APP_VER,
+    dots: '',
+    eggOpen: false
+  },
+
+  onInit() {
+    this.tapCount = 0
+    this.lastTap = 0
+    this.lockTap = 0
+    this.build()
+  },
+
+  build() {
+    const rows = []
+    for (let i = 0; i < ABOUT.length; i++) {
+      const kind = ABOUT[i][0]
+      const txt = ABOUT[i][1]
+      if (kind === 'g') { rows.push({ c: 'r-g', t: '' }); continue }
+      const cls = kind === 's' ? 'r-s' : 'r-p'
+      const parts = wrapText(txt, CPL)
+      for (let j = 0; j < parts.length; j++) rows.push({ c: cls, t: parts[j] })
+    }
+    this.rows = rows
+  },
+
+  ban() {},
+  lock() { this.lockTap = Date.now() },
+
+  // ---- 彩蛋：2 秒内连点「关于」7 次
+  tapTitle() {
+    const now = Date.now()
+    if (now - this.lastTap > 2000) this.tapCount = 0
+    this.lastTap = now
+    this.tapCount++
+    if (this.tapCount >= 7) {
+      this.tapCount = 0
+      this.dots = ''
+      this.eggOpen = true
+      return
+    }
+    const DOTS = ['', '·', '··', '···']
+    this.dots = this.tapCount >= 4 ? DOTS[Math.min(3, this.tapCount - 3)] : ''
+  },
+
+  closeEgg() { this.lock(); this.eggOpen = false },
+
+  unlockEnd() {
+    this.lock()
+    this.eggOpen = false
+    markCleared(() => {
+      prompt.showToast({ message: '已标记通关' })
+    })
+  },
+
+  // 清除跨周目标记：想从头体验时用
+  resetProgress() {
+    this.lock()
+    this.eggOpen = false
+    clearProgress(() => {
+      prompt.showToast({ message: '周目进度已清除' })
+    })
+  },
+
+  unlockCg() {
+    this.lock()
+    this.eggOpen = false
+    const all = []
+    for (let i = 0; i < CGG.length; i++) {
+      const im = CGG[i].im || []
+      for (let j = 0; j < im.length; j++) {
+        if (all.indexOf(im[j]) < 0) all.push(im[j])
+      }
+    }
+    saveSeen(all, () => {
+      prompt.showToast({ message: '已解锁全部 CG（' + all.length + ' 张）' })
+    })
+  },
+
+  back() { this.lock(); router.back() }
+}
+</script>
